@@ -14,9 +14,11 @@ For a side-by-side look at Amazon, Target, Walmart, Best Buy, Costco, Apple and 
 
 For TVs, cameras, appliances and game consoles, see [Best Buy's return rules by product](/guides/best-buy-return-policy-by-product/). For phones, cellular tablets and the $45 restocking fee, see the [Best Buy phone return policy](/guides/best-buy-phone-return-policy/).
 
+Phones and other activatable devices get **14 days** from the day you receive them (**30 days** for Verizon), a **$45** restocking fee applies to opened devices except prepaid phones, and if you paid more than $800 in cash Best Buy refunds you by check within 10 business days (otherwise it reimburses you in the same way you paid).
+
 ## How many days do you have to return to Best Buy?
 
-According to [Best Buy's Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014), the return period **begins the day you receive your product**, not the day you ordered it. For a store-by-store look at order date vs delivery, see [when a return window starts](/guides/when-does-return-window-start/). The same windows apply to new, clearance, open-box, refurbished and pre-owned products. Best Buy says these standard windows apply to purchases made before Oct. 30, 2026, and after Dec. 31, 2026. For purchases in between, see the [holiday return window](#is-there-a-holiday-return-window) below.
+According to [Best Buy's Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014), the return period **begins the day you receive your product**, not the day you ordered it. For a store-by-store look at order date vs delivery, see [when a return window starts](/guides/when-does-return-window-start/). The same windows apply to new, clearance, open-box, refurbished and pre-owned products; the [Best Buy open-box return policy](/guides/best-buy-open-box-return-policy/) covers Final Sale, condition grades and what to bring back. Best Buy says these standard windows apply to purchases made before Oct. 30, 2026, and after Dec. 31, 2026. For purchases in between, see the [holiday return window](#is-there-a-holiday-return-window) below.
 
 | Product | Standard (free My Best Buy or no account) | My Best Buy Plus and Total members |
 | --- | --- | --- |

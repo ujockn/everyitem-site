@@ -33,7 +33,7 @@ These are the standard windows for purchases made before Oct. 30, 2026 or after 
 
 Two shipping limits matter for big items: **TVs over 50 inches and major appliances can't be sent back with Best Buy's prepaid label**. The $45 phone fee doesn't apply to prepaid phones, and opened LEGO and trading cards can't be returned at all.
 
-The window starts **the day you receive the item**, not the day you order it, and it's the same for new, open-box, clearance, refurbished and pre-owned products. The longer member windows don't apply to items sold by Marketplace (third-party) sellers.
+The window starts **the day you receive the item**, not the day you order it, and it's the same for new, open-box, clearance, refurbished and pre-owned products. For Final Sale clearance, condition grades and what to bring back, see the [Best Buy open-box return policy](/guides/best-buy-open-box-return-policy/). The longer member windows don't apply to items sold by Marketplace (third-party) sellers.
 
 ## Which Best Buy products have a restocking fee?
 

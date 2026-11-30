@@ -7,11 +7,11 @@ category: Store return policies
 quick_answer: Usually not, even with the receipt. Target, Walmart, Amazon, Best Buy and Costco all treat gift cards (store cards and prepaid Visa, Mastercard and Amex cards) as non-returnable or non-refundable, except where the law requires otherwise. In California, a balance under $15 can be redeemed for cash. Keep the receipt anyway, because Best Buy only replaces a lost or stolen card with proof of purchase.
 draft: false
 ---
-Buy a $100 Target GiftCard, keep the receipt, change your mind the next day, and you still can't get the $100 back. Target's [returns page](https://www.target.com/help/articles/returns-exchanges/returns) lists Target GiftCards and prepaid Visa, Mastercard and American Express gift cards as final sale, not returnable or redeemable for cash except where the law requires it. Walmart, Amazon, Best Buy and Costco say much the same. So the short answer is no: a receipt doesn't make a gift card returnable at these stores. This guide shows each store's rule, the legal exceptions (California's cash-back rule changed in 2026), and the jobs the receipt can still do for you. Every detail comes from official pages, linked in [Sources](#sources).
+Are gift cards refundable? Buy a $100 Target GiftCard, keep the receipt, change your mind the next day, and you still can't get the $100 back. Target's [returns page](https://www.target.com/help/articles/returns-exchanges/returns) lists Target GiftCards and prepaid Visa, Mastercard and American Express gift cards as final sale, not returnable or redeemable for cash except where the law requires it. Walmart, Amazon, Best Buy and Costco say much the same. So the short answer is no: a receipt doesn't make a gift card returnable at these stores. This guide shows each store's rule, the legal exceptions (California's cash-back rule changed in 2026), and the jobs the receipt can still do for you. Every detail comes from official pages, linked in [Sources](#sources).
 
 **Last checked: November 15, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Target, Walmart, Amazon, Best Buy or Costco. This is general information, not legal advice.
 
-## Can you return a gift card? Store by store
+## Are gift cards returnable? Store by store
 
 | Store | Returnable with receipt? | What the store says |
 | --- | --- | --- |

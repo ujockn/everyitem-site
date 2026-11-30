@@ -56,6 +56,7 @@ If you return an opened activatable device, Best Buy lists a **$45** restocking 
 - [Walmart return policy](/guides/walmart-return-policy/)
 - [Best Buy return policy](/guides/best-buy-return-policy/)
 - [Best Buy phone return policy](/guides/best-buy-phone-return-policy/)
+- [Best Buy open-box return policy](/guides/best-buy-open-box-return-policy/)
 - [Costco return policy](/guides/costco-return-policy/)
 - [Apple return policy](/guides/apple-return-policy/)
 - [Lowe's return policy](/guides/lowes-return-policy/)

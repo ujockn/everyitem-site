@@ -9,7 +9,7 @@ draft: false
 ---
 Open the box on a new phone from Best Buy, decide it's not for you, and the return costs **$45**, according to [Best Buy's Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014). Wait too long and you may not be able to return it at all. Most Best Buy purchases made this holiday season can go back until Jan. 15, 2027, but phones keep a 14-day window, and a paid membership doesn't stretch it either.
 
-The short answer: you have **14 days** from the day you get the phone (**30 days** for a Verizon device). The same rule covers cellular iPads and other tablets with a cellular connection. If you paid cash and the phone cost more than $800, Best Buy refunds you **by check**, not in cash. Below is how each piece works, taken from Best Buy's own pages, linked in [Sources](#sources).
+Phones and other activatable devices get **14 days** from the day you receive them (**30 days** for Verizon), a **$45** restocking fee applies to opened devices except prepaid phones, and if you paid more than $800 in cash Best Buy refunds you by check within 10 business days (otherwise it reimburses you in the same way you paid). The same 14-day rule covers cellular iPads and other tablets with a cellular connection. Below is how each piece works, taken from Best Buy's official pages, linked in [Sources](#sources).
 
 **Last checked: November 26, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Best Buy, Apple, Verizon or any carrier. Best Buy can change its policy at any time, so confirm on the official page before you rely on a date.
 
