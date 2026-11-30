@@ -9,6 +9,8 @@ draft: false
 ---
 A gift you buy in October can run out of return time before anyone opens it. Amazon, for example, says it may charge a **late fee of 20% of the item price** if you miss the "return by date", and 100% once 30 more days pass, per the [Amazon Return Policy](https://www.amazon.com/gp/help/customer/display.html?nodeId=GKM69DUUYKQWKWX7). The holiday extensions help, but each store has its own purchase dates, end dates and exclusions. This guide puts the 2026 rules for Walmart, Target, Amazon, Best Buy and Costco side by side, shows how to work out your own last day, and covers gift returns. Every detail comes from the stores' official pages, linked in [Sources](#sources).
 
+For standard windows next to these holiday dates, see [return windows compared](/guides/return-windows-compared/).
+
 **Last checked: Nov 3, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Walmart, Target, Amazon, Best Buy or Costco. Stores can change these rules at any time, so confirm on the official page before you rely on a date.
 
 ## The 2026 holiday return deadlines at a glance

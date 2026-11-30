@@ -11,6 +11,8 @@ Apple gives you **14 calendar days** from the day a product arrives to send it b
 
 **Last checked: November 16, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Apple. This is general information for purchases in the U.S., not legal advice.
 
+For a side-by-side look at Amazon, Target, Walmart, Best Buy, Costco, Apple and Lowe's, including 2026 holiday dates, see [return windows compared](/guides/return-windows-compared/).
+
 ## Apple return policy at a glance
 
 | Question | Apple's rule |

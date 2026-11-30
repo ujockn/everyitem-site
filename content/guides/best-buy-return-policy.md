@@ -10,6 +10,8 @@ This guide explains Best Buy's return policy in plain English: how many days you
 
 **Last checked: Nov 2, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Best Buy.
 
+For a side-by-side look at Amazon, Target, Walmart, Best Buy, Costco, Apple and Lowe's, including 2026 holiday dates, see [return windows compared](/guides/return-windows-compared/).
+
 For TVs, cameras, appliances and game consoles, see [Best Buy's return rules by product](/guides/best-buy-return-policy-by-product/). For phones, cellular tablets and the $45 restocking fee, see the [Best Buy phone return policy](/guides/best-buy-phone-return-policy/).
 
 ## How many days do you have to return to Best Buy?

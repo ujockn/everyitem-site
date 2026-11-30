@@ -10,6 +10,8 @@ This guide explains Amazon's return policy in plain English: how long you have, 
 
 **Last checked: Nov 2, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Amazon.
 
+For a side-by-side look at Amazon, Target, Walmart, Best Buy, Costco, Apple and Lowe's, including 2026 holiday dates, see [return windows compared](/guides/return-windows-compared/).
+
 ## How many days do you have to return to Amazon?
 
 According to the [Amazon Return Policy](https://www.amazon.com/gp/help/customer/display.html?nodeId=GKM69DUUYKQWKWX7), most items can be returned for a refund or replacement **within 30 days of delivery**, as long as they're in original or unused condition. Your exact deadline is the "return by date" in your return confirmation email or in Your Orders. For a store-by-store look at delivery vs order date, see [when a return window starts](/guides/when-does-return-window-start/).

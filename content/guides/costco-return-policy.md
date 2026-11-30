@@ -10,6 +10,8 @@ This guide explains Costco's return policy in plain English: what the satisfacti
 
 **Last checked: Oct 22, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Costco.
 
+For a side-by-side look at Amazon, Target, Walmart, Best Buy, Costco, Apple and Lowe's, including 2026 holiday dates, see [return windows compared](/guides/return-windows-compared/).
+
 ## How long do you have to return to Costco?
 
 [Costco's return policy](https://customerservice.costco.com/app/answers/answer_view/a_id/1191) is built around its **Risk-Free 100% Satisfaction Guarantee**. Costco says it guarantees your satisfaction on every product it sells and will refund your purchase price, with a list of exceptions. For most products, the policy **doesn't state a return deadline**. Costco adds that "limitations apply" and points members to the membership counter or Costco.com for details.

@@ -11,6 +11,8 @@ This guide explains Target's return policy in plain English: how many days you g
 
 **Last checked: Nov 3, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Target.
 
+For a side-by-side look at Amazon, Target, Walmart, Best Buy, Costco, Apple and Lowe's, including 2026 holiday dates, see [return windows compared](/guides/return-windows-compared/).
+
 ## How many days do you have to return to Target?
 
 Target's [return policy overview](https://www.target.com/returns) lists **90 days for most items sold by Target**. Target's online return center says it may decline a return if the item appears worn or used, or was opened. For Target.com orders, the clock starts when you receive the item: when it's delivered, delivered by a Shipt shopper, or picked up in store. For a store-by-store look at order date vs delivery, see [when a return window starts](/guides/when-does-return-window-start/).

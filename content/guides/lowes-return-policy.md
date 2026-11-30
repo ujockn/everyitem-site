@@ -11,6 +11,8 @@ A new washer that turns out to be the wrong fit has to be returned to Lowe's wit
 
 **Last checked: Nov 17, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Lowe's. Lowe's can change its policy at any time, so confirm on the official page before you rely on a date.
 
+For a side-by-side look at Amazon, Target, Walmart, Best Buy, Costco, Apple and Lowe's, including 2026 holiday dates, see [return windows compared](/guides/return-windows-compared/).
+
 ## Lowe's return policy at a glance
 
 | What you bought | Return window | Notes |

@@ -10,6 +10,8 @@ This guide explains Walmart's return policy in plain English: how many days you 
 
 **Last checked: Oct 22, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Walmart.
 
+For a side-by-side look at Amazon, Target, Walmart, Best Buy, Costco, Apple and Lowe's, including 2026 holiday dates, see [return windows compared](/guides/return-windows-compared/).
+
 ## How many days do you have to return to Walmart?
 
 [Walmart's Return Policy](https://corporate.walmart.com/policies) (updated Oct 9, 2026) gives you **90 days after purchase or upon receipt** to return or exchange most items. It applies to Walmart U.S. stores, Walmart.com and Walmart Business. Bring your store receipt or order number, and Walmart refunds your original form of payment. Your Walmart.com purchase history shows the last eligible return date for each item. For how stores count that clock, see [when a return window starts](/guides/when-does-return-window-start/).

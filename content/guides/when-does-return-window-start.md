@@ -11,6 +11,8 @@ Order something on a Monday, have it show up on Friday, and you might lose four 
 
 The short answer: at most big stores, the clock starts **when the item reaches you**, not when you click "Place order". Walmart is the one with fuzzy wording, and the holiday windows follow their own rules. Below is what each store's official policy says, and where it doesn't say.
 
+For standard and 2026 holiday windows side by side, see [return windows compared](/guides/return-windows-compared/).
+
 **Last checked: Nov 25, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Best Buy, Amazon, Target, Walmart, Costco or Apple. Stores can change their policies at any time, so confirm on the official page before you rely on a date.
 
 ## The short answer: store by store
