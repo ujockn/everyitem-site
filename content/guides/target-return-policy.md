@@ -13,7 +13,7 @@ This guide explains Target's return policy in plain English: how many days you g
 
 ## How many days do you have to return to Target?
 
-Target's [return policy overview](https://www.target.com/returns) lists **90 days for most items sold by Target**. Target's online return center says it may decline a return if the item appears worn or used, or was opened. For Target.com orders, the clock starts when you receive the item: when it's delivered, delivered by a Shipt shopper, or picked up in store.
+Target's [return policy overview](https://www.target.com/returns) lists **90 days for most items sold by Target**. Target's online return center says it may decline a return if the item appears worn or used, or was opened. For Target.com orders, the clock starts when you receive the item: when it's delivered, delivered by a Shipt shopper, or picked up in store. For a store-by-store look at order date vs delivery, see [when a return window starts](/guides/when-does-return-window-start/).
 
 | Item | Return window | Notes |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ Target says a **restocking charge of up to $35 may apply to phones**, except whe
 
 ## Returning to Target without a receipt
 
-Target can often find your purchase for you. Return barcodes and receipts are in your Target account for online orders, and for store purchases paid with a card linked to your account or with Wallet in the Target app. The store can also try a **receipt lookup** if you bring the card you paid with.
+For a store-by-store walkthrough, see [how to return something without a receipt](/guides/return-without-receipt/). Target can often find your purchase for you. Return barcodes and receipts are in your Target account for online orders, and for store purchases paid with a card linked to your account or with Wallet in the Target app. The store can also try a **receipt lookup** if you bring the card you paid with.
 
 Without any proof of purchase, Target says you **may** get a **merchandise return card** instead of a refund. Here's what to know about it:
 

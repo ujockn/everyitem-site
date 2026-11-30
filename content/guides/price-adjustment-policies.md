@@ -1,6 +1,6 @@
 ---
 title: Price Adjustment Policies: Which Stores Refund the Difference?
-seo_title: Price Adjustment Policies: Who Refunds a Price Drop? | Every Item
+seo_title: Price Drop After You Buy? Who Refunds the Difference | Every Item
 description: Price dropped after you bought? Target, Best Buy, Costco and Home Depot may refund the difference. Amazon and Walmart don't. Windows, proof and how to ask.
 updated: 2026-11-04
 category: Store return policies
@@ -22,7 +22,7 @@ This guide is about the first one, plus the competitor rules where a store's own
 
 For clothing and department stores like Nordstrom, Gap, Banana Republic and Shopbop, see our [clothing store price adjustment guide](/guides/clothing-store-price-adjustment-policies/).
 
-For West Elm, Pottery Barn, Wayfair and other furniture stores, see [furniture store price adjustments](/guides/furniture-store-price-adjustment-policies/).
+For West Elm, Pottery Barn, Wayfair and other furniture stores, see [furniture store price adjustments](/guides/furniture-store-price-adjustment-policies/). For Dell, Apple, Samsung, B&H, Micro Center and Newegg, see [electronics store price adjustments](/guides/electronics-store-price-adjustment-policies/).
 
 ## Which stores refund the difference? At a glance
 
@@ -170,6 +170,10 @@ All checked on Nov 4, 2026:
 This guide is not affiliated with Target, Best Buy, Costco, The Home Depot, Lowe's, Walmart, Amazon or Chase. Each store says it may change its policy and may deny or limit requests.
 
 ## Frequently asked questions
+
+### Which stores refund the difference if the price drops after I buy?
+
+Target, Best Buy, Costco and Home Depot may refund the difference if their own price drops. Amazon and Walmart do not offer a price adjustment; some shoppers return the item and buy it again if it's still returnable. Windows and proof rules differ by store, so check the sections above.
 
 ### Will Target refund the difference if the price drops after I buy?
 

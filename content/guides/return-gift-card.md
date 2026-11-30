@@ -1,6 +1,6 @@
 ---
 title: Can You Return a Gift Card? Target, Walmart, Amazon, Best Buy and Costco Rules
-seo_title: Can You Return a Gift Card? Store Rules | Every Item
+seo_title: Can You Return Gift Cards? Target, Walmart & More | Every Item
 description: Can you return a gift card with the receipt? Not at Target, Walmart, Amazon, Best Buy or Costco. Legal cash-out rules, and why to keep the receipt.
 updated: 2026-11-15
 category: Store return policies
@@ -101,9 +101,13 @@ This guide is not affiliated with any store mentioned. Stores can change their p
 
 ## Frequently asked questions
 
+### Can you return gift cards?
+
+Not at Target, Walmart, Amazon, Best Buy or Costco. All five list gift cards as non-returnable or non-refundable, and having the receipt doesn't change that. The only exceptions they mention are cases where the law requires a refund or cash-out.
+
 ### Can you return a gift card if you have the receipt?
 
-Not at Target, Walmart, Amazon, Best Buy or Costco. All five list gift cards as non-returnable or non-refundable, and the receipt doesn't change that. The only exceptions they mention are cases where the law requires a refund or cash-out.
+No. Those same five stores still treat gift cards as non-returnable or non-refundable when you have the receipt, except where the law requires a refund or cash-out.
 
 ### Can you return a Visa or Mastercard gift card?
 

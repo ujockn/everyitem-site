@@ -1,6 +1,6 @@
 ---
 title: Returning a Gift Without a Receipt: Target, Walmart, Amazon, Best Buy, Costco
-seo_title: Return a Gift Without a Receipt | Store Rules | Every Item
+seo_title: Can You Return a Gift Without a Receipt? | Every Item
 description: Return a gift without a receipt at Target, Walmart, Amazon, Best Buy and Costco: what you get back, ID rules and gift receipts.
 updated: 2026-11-16
 category: Store return policies

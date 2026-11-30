@@ -11,7 +11,7 @@ Open a point-and-shoot camera from Best Buy, change your mind, and the return co
 
 **Last checked: November 12, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Best Buy.
 
-For the full policy (receipts, refunds, nonreturnable items), see our main [Best Buy return policy guide](/guides/best-buy-return-policy/).
+For the full policy (receipts, refunds, nonreturnable items), see our main [Best Buy return policy guide](/guides/best-buy-return-policy/). For phones and the $45 fee, see the [Best Buy phone return policy](/guides/best-buy-phone-return-policy/).
 
 ## Best Buy returns by product: the short answer
 

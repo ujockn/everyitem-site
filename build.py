@@ -509,10 +509,13 @@ def build_llms_txt(guides, out_dir):
         "",
         "> Every Item is an iPhone app, built by a solo developer, for keeping "
         "receipts, return windows, warranties and a home inventory on your iPhone. "
-        "It is free, with an optional Pro plan at $34.99 lifetime or $19.99 per year. "
-        "No account is required, and everything stays on your iPhone.",
+        "The app is free, with no item limit and no account, and everything stays "
+        "on your iPhone. The free app includes receipt scanning, return and warranty "
+        "reminders, CSV export, automatic backups and an emergency insurance PDF. "
+        "Pro is optional: $34.99 once, or $19.99 a year, for a custom insurance "
+        "report and a room-by-room walkthrough, and it works with Apple Family Sharing.",
         "",
-        "This site also publishes plain-English guides to store return policies, "
+        "This site also publishes free, no-sign-up guides to store return policies, "
         "warranties, receipts and home inventories. The list below is the published "
         "guides. Store policies change, so confirm the current details with the "
         "retailer or manufacturer before you rely on them.",

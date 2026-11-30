@@ -1,6 +1,6 @@
 ---
 title: Walmart Return Policy: Return Windows, Receipts and Exceptions
-seo_title: Walmart Return Policy: Days, Receipts & Exceptions | Every Item
+seo_title: Walmart Return Policy: How Many Days You Have | Every Item
 description: How many days you have to return to Walmart, shorter windows for phones and electronics, holiday returns, no-receipt rules, refund timing and final sale items.
 updated: 2026-10-22
 category: Store return policies
@@ -12,7 +12,7 @@ This guide explains Walmart's return policy in plain English: how many days you 
 
 ## How many days do you have to return to Walmart?
 
-[Walmart's Return Policy](https://corporate.walmart.com/policies) (updated Oct 9, 2026) gives you **90 days after purchase or upon receipt** to return or exchange most items. It applies to Walmart U.S. stores, Walmart.com and Walmart Business. Bring your store receipt or order number, and Walmart refunds your original form of payment. Your Walmart.com purchase history shows the last eligible return date for each item.
+[Walmart's Return Policy](https://corporate.walmart.com/policies) (updated Oct 9, 2026) gives you **90 days after purchase or upon receipt** to return or exchange most items. It applies to Walmart U.S. stores, Walmart.com and Walmart Business. Bring your store receipt or order number, and Walmart refunds your original form of payment. Your Walmart.com purchase history shows the last eligible return date for each item. For how stores count that clock, see [when a return window starts](/guides/when-does-return-window-start/).
 
 Some items have shorter or longer windows:
 
@@ -54,7 +54,7 @@ Consumer electronics and collectible **bundles** must be returned together to ge
 
 ## Returning to Walmart without a receipt
 
-**Lost the receipt?** Walmart can try to look up store purchases with the debit or credit card you used, and online orders with your phone number or email.
+**Lost the receipt?** Walmart can try to look up store purchases with the debit or credit card you used, and online orders with your phone number or email. For a store-by-store walkthrough, see [how to return something without a receipt](/guides/return-without-receipt/).
 
 **No receipt at all?** Walmart says:
 

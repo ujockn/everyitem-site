@@ -1,6 +1,6 @@
 ---
 title: Best Buy Return Policy: Return Windows, Fees and Exceptions
-seo_title: Best Buy Return Policy: Days, Fees & Exceptions | Every Item
+seo_title: Best Buy Return Policy: How Many Days and Fees | Every Item
 description: How many days you have to return to Best Buy, what members get, restocking fees on phones and cameras, no-receipt returns and items you can't return.
 updated: 2026-11-02
 category: Store return policies
@@ -10,11 +10,11 @@ This guide explains Best Buy's return policy in plain English: how many days you
 
 **Last checked: Nov 2, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Best Buy.
 
-For TVs, cameras, appliances and game consoles, see [Best Buy's return rules by product](/guides/best-buy-return-policy-by-product/).
+For TVs, cameras, appliances and game consoles, see [Best Buy's return rules by product](/guides/best-buy-return-policy-by-product/). For phones, cellular tablets and the $45 restocking fee, see the [Best Buy phone return policy](/guides/best-buy-phone-return-policy/).
 
 ## How many days do you have to return to Best Buy?
 
-According to [Best Buy's Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014), the return period **begins the day you receive your product**, not the day you ordered it. The same windows apply to new, clearance, open-box, refurbished and pre-owned products. Best Buy says these standard windows apply to purchases made before Oct. 30, 2026, and after Dec. 31, 2026. For purchases in between, see the [holiday return window](#is-there-a-holiday-return-window) below.
+According to [Best Buy's Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014), the return period **begins the day you receive your product**, not the day you ordered it. For a store-by-store look at order date vs delivery, see [when a return window starts](/guides/when-does-return-window-start/). The same windows apply to new, clearance, open-box, refurbished and pre-owned products. Best Buy says these standard windows apply to purchases made before Oct. 30, 2026, and after Dec. 31, 2026. For purchases in between, see the [holiday return window](#is-there-a-holiday-return-window) below.
 
 | Product | Standard (free My Best Buy or no account) | My Best Buy Plus and Total members |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ For services and subscriptions (such as antivirus software and Microsoft 365), B
 
 ## Returning without a receipt
 
-Best Buy's policy says returns **without proof of purchase** may require an email address, will be refunded as **store credit**, may be denied or limited, and **won't include sales tax and fees**. So a receipt (or the order in your Best Buy account) makes a big difference.
+Best Buy's policy says returns **without proof of purchase** may require an email address, will be refunded as **store credit**, may be denied or limited, and **won't include sales tax and fees**. So a receipt (or the order in your Best Buy account) makes a big difference. For a store-by-store walkthrough, see [how to return something without a receipt](/guides/return-without-receipt/).
 
 ## How to return something to Best Buy
 

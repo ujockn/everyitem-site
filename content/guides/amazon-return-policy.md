@@ -1,6 +1,6 @@
 ---
 title: Amazon Return Policy: Return Windows, Fees and Exceptions
-seo_title: Amazon Return Policy: Days, Fees & Exceptions | Every Item
+seo_title: Amazon Return Policy: How Many Days You Have | Every Item
 description: How many days you have to return to Amazon, which items get 15, 90 or 365 days, return fees, refund timing and what you can't send back.
 updated: 2026-11-02
 category: Store return policies
@@ -12,7 +12,7 @@ This guide explains Amazon's return policy in plain English: how long you have, 
 
 ## How many days do you have to return to Amazon?
 
-According to the [Amazon Return Policy](https://www.amazon.com/gp/help/customer/display.html?nodeId=GKM69DUUYKQWKWX7), most items can be returned for a refund or replacement **within 30 days of delivery**, as long as they're in original or unused condition. Your exact deadline is the "return by date" in your return confirmation email or in Your Orders.
+According to the [Amazon Return Policy](https://www.amazon.com/gp/help/customer/display.html?nodeId=GKM69DUUYKQWKWX7), most items can be returned for a refund or replacement **within 30 days of delivery**, as long as they're in original or unused condition. Your exact deadline is the "return by date" in your return confirmation email or in Your Orders. For a store-by-store look at delivery vs order date, see [when a return window starts](/guides/when-does-return-window-start/).
 
 | Return window | What it covers |
 | --- | --- |
