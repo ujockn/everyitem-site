@@ -56,7 +56,7 @@ Guides live in `content/guides/`. Each `.md` file becomes a page at `https://eve
    - `## Heading` starts a section and is added to the "On this page" table of contents automatically.
    - `**bold**`, `*italic*`, `[link text](https://example.com)`, `- bullet`, `1. step`, and tables all work.
    - **FAQ:** add a heading called `## Frequently asked questions` at the end. Each `### Question?` under it, with its answer below, becomes an FAQ entry, and it's also added to the Google structured data (FAQPage JSON-LD) for you.
-   - You don't write the call-to-action box, the "Last updated" line or the disclaimer. The template adds them.
+   - You don't write the call-to-action box, the "Last checked" line in the header or the disclaimer. The template adds the header date from `updated:`. Put a matching `**Last checked: Mon D, YYYY.**` line in the body; the build stops if they disagree.
 4. **Preview it** with `python3 build.py --drafts --serve` and go to `http://localhost:8000/guides/<file-name>/`.
 5. **Publish it** by deleting the `draft: true` line, then running `python3 build.py`. The guide now appears on `/guides/` and in `sitemap.xml` automatically.
 
@@ -65,7 +65,7 @@ Guides live in `content/guides/`. Each `.md` file becomes a page at `https://eve
 - The build **stops** if a guide you're publishing still contains the word `TODO`, has a missing field, or uses a bad date. Fix the message it prints and run it again.
 - It prints a `note:` if a title or description is too long or too short for Google.
 
-**Accuracy rule for return-policy guides:** only write what the store's official policy page says, link to that page in a "Sources" section, and update the `updated:` date whenever you re-check it. Don't write policy details from memory.
+**Accuracy rule for return-policy guides:** only write what the store's official policy page says, link to that page in a "Sources" section, and update the `updated:` date and the body's "Last checked" line whenever you re-check it. Don't write policy details from memory.
 
 ## 4. Edit the other pages
 
@@ -92,11 +92,11 @@ dist/
   guides/<slug>/index.html   each guide
   privacy/index.html  terms/index.html  support/index.html
   404.html
-  sitemap.xml  robots.txt
+  sitemap.xml  robots.txt  llms.txt
   styles.css  icon.svg  favicon.svg  favicon-32.png  apple-touch-icon.png  og-image.png
 ```
 
-Every page gets a unique title and description, a canonical URL on `https://everyitem.app`, Open Graph and Twitter tags, and clean URLs (`/privacy/` instead of `/privacy.html`). Guides also get Article, BreadcrumbList and FAQPage structured data.
+Every page gets a unique title and description, a canonical URL on `https://everyitem.app`, Open Graph and Twitter tags, and clean URLs (`/privacy/` instead of `/privacy.html`). Guides also get Article, BreadcrumbList and FAQPage structured data. `/guides/` gets CollectionPage and ItemList data. `llms.txt` is generated from published guide front matter for AI crawlers.
 
 ## 6. Project layout
 

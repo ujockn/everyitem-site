@@ -15,7 +15,7 @@ What goes where:
     pages/*.html            Home, privacy, terms, support, 404 (HTML + a small header)
     content/guides/*.md     One Markdown file per guide -> /guides/<file-name>/
     templates/*.html        The shared page layout and the guide layout
-    static/                 Copied as-is (CSS, favicon, images, robots.txt is generated)
+    static/                 Copied as-is (CSS, favicon, images; robots.txt and llms.txt are generated)
 
 A guide is skipped (treated as a draft) if its file name starts with "_"
 or its header says `draft: true`.
@@ -126,6 +126,50 @@ def nice_date(iso):
     return f"{d.strftime('%B')} {d.day}, {d.year}"
 
 
+MONTHS = {
+    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+    "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
+    "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+    "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12,
+}
+LAST_CHECKED_RE = re.compile(r"\*\*Last checked:\s*([^*]+)\*\*", re.I)
+
+
+def parse_pretty_date(text):
+    """Parse 'Nov 3, 2026' or 'November 16, 2026.' into YYYY-MM-DD, or None."""
+    text = text.strip().strip(".").strip()
+    match = re.fullmatch(r"([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})", text)
+    if not match:
+        return None
+    month = MONTHS.get(match.group(1).lower())
+    if not month:
+        return None
+    try:
+        return date(int(match.group(3)), month, int(match.group(2))).isoformat()
+    except ValueError:
+        return None
+
+
+def check_last_checked(source_name, body, updated, is_draft):
+    """Published guides must have a body 'Last checked' date that matches updated:."""
+    match = LAST_CHECKED_RE.search(body)
+    if not match:
+        if not is_draft:
+            print(f"  note: {source_name}: no 'Last checked' line in the body.")
+        return
+    parsed = parse_pretty_date(match.group(1))
+    if parsed is None:
+        sys.exit(f"ERROR: {source_name}: could not parse Last checked date "
+                 f"{match.group(1)!r}. Use a date like 'Nov 3, 2026'.")
+    if parsed != updated:
+        sys.exit(f"ERROR: {source_name}: body says Last checked {parsed} but "
+                 f"updated: is {updated}. They must match (dateModified uses updated).")
+
+
+def organization():
+    return {"@type": "Organization", "name": SITE["owner"], "url": SITE["url"] + "/"}
+
+
 def json_ld(*objects):
     blocks = []
     for obj in objects:
@@ -213,16 +257,27 @@ def support_notice():
 
 
 def home_schema():
+    # MobileApplication is the accurate type for an iOS app. Do not add
+    # aggregateRating or review: the App Store listing had 0 ratings as of
+    # 2026-11-29 (iTunes lookup API, app ID 6829561211). Google will not
+    # show star rich results until there are genuine ratings to cite.
+    app_store = "https://apps.apple.com/app/id6829561211"
     return {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
+        "@type": "MobileApplication",
         "name": SITE["name"],
         "operatingSystem": "iOS",
         "applicationCategory": "ProductivityApplication",
         "description": SITE["tagline"],
         "url": SITE["url"] + "/",
-        "author": {"@type": "Organization", "name": SITE["owner"], "url": SITE["base_url"] if "base_url" in SITE else "https://everyitem.app/"},
-        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        "image": SITE["url"] + SITE["og_image"],
+        "installUrl": app_store,
+        "author": organization(),
+        "offers": [
+            {"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD"},
+            {"@type": "Offer", "name": "Pro Lifetime", "price": "34.99", "priceCurrency": "USD"},
+            {"@type": "Offer", "name": "Pro Yearly", "price": "19.99", "priceCurrency": "USD"},
+        ],
     }
 
 
@@ -272,6 +327,7 @@ def load_guides(include_drafts):
             date.fromisoformat(meta["updated"])
         except ValueError:
             sys.exit(f"ERROR: {src.name}: 'updated' must look like 2026-10-21")
+        check_last_checked(src.name, body, meta["updated"], is_draft)
         if not is_draft and "TODO" in (body + " ".join(meta.values())):
             sys.exit(f"ERROR: {src.name} still contains 'TODO'. Finish it or mark it draft: true.")
         slug = meta.get("slug") or src.stem.lstrip("_")
@@ -323,7 +379,7 @@ def build_guide(guide, base, guide_tpl, css_href, out_dir):
         "description": guide["description"],
         "datePublished": published,
         "dateModified": guide["updated"],
-        "author": {"@type": "Organization", "name": SITE["owner"], "url": SITE["base_url"] if "base_url" in SITE else "https://everyitem.app/"},
+        "author": organization(),
         "publisher": {"@type": "Organization", "name": SITE["name"],
                       "logo": {"@type": "ImageObject",
                                "url": SITE["url"] + "/apple-touch-icon.png"}},
@@ -363,12 +419,21 @@ def build_guide(guide, base, guide_tpl, css_href, out_dir):
         draft=guide["draft"]))
 
 
+def guides_in_index_order(guides):
+    """Same category grouping and within-category order as the /guides/ page."""
+    categories = GUIDE_CATEGORIES + sorted(
+        {g["category"] for g in guides} - set(GUIDE_CATEGORIES))
+    ordered = []
+    for cat in categories:
+        ordered.extend(g for g in guides if g["category"] == cat)
+    return ordered
+
+
 def build_guides_index(guides, base, css_href, out_dir):
     if guides:
         sections = []
-        categories = GUIDE_CATEGORIES + sorted(
-            {g["category"] for g in guides} - set(GUIDE_CATEGORIES))
-        for cat in categories:
+        for cat in GUIDE_CATEGORIES + sorted(
+            {g["category"] for g in guides} - set(GUIDE_CATEGORIES)):
             items = [g for g in guides if g["category"] == cat]
             if not items:
                 continue
@@ -393,11 +458,73 @@ def build_guides_index(guides, base, css_href, out_dir):
 <div class="container guides">
 {listing}
 </div>"""
+    description = ("Plain-English guides to store return policies, warranty coverage, "
+                   "organizing receipts and making a home inventory for insurance.")
     write(out_dir, "/guides/", page_html(
         base, title="Guides: Returns, Warranties & Receipts | Every Item",
-        description=("Plain-English guides to store return policies, warranty coverage, "
-                     "organizing receipts and making a home inventory for insurance."),
-        path="/guides/", body=body, css_href=css_href))
+        description=description, path="/guides/", body=body, css_href=css_href,
+        schema=json_ld(*guides_index_schema(guides, description))))
+
+
+def guides_index_schema(guides, description):
+    """CollectionPage + ItemList + breadcrumbs for /guides/. Drafts stay out."""
+    published = [g for g in guides_in_index_order(guides) if not g["draft"]]
+    items = [{
+        "@type": "ListItem",
+        "position": i,
+        "name": g["title"],
+        "url": SITE["url"] + g["path"],
+    } for i, g in enumerate(published, 1)]
+    return [{
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Guides: Returns, Warranties & Receipts",
+        "description": description,
+        "url": SITE["url"] + "/guides/",
+        "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"},
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": len(items),
+            "itemListElement": items,
+        },
+    }, {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE["url"] + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Guides", "item": SITE["url"] + "/guides/"},
+        ],
+    }]
+
+
+def build_llms_txt(guides, out_dir):
+    """Write /llms.txt from published guide front matter (llmstxt.org format)."""
+    cat_rank = {c: i for i, c in enumerate(GUIDE_CATEGORIES)}
+    published = sorted(
+        (g for g in guides if not g["draft"]),
+        key=lambda g: (cat_rank.get(g["category"], len(cat_rank)), g["category"], g["title"].lower()),
+    )
+    lines = [
+        "# Every Item",
+        "",
+        "> Every Item is an iPhone app, built by a solo developer, for keeping "
+        "receipts, return windows, warranties and a home inventory on your iPhone. "
+        "It is free, with an optional Pro plan at $34.99 lifetime or $19.99 per year. "
+        "No account is required, and everything stays on your iPhone.",
+        "",
+        "This site also publishes plain-English guides to store return policies, "
+        "warranties, receipts and home inventories. The list below is the published "
+        "guides. Store policies change, so confirm the current details with the "
+        "retailer or manufacturer before you rely on them.",
+        "",
+        "## Guides",
+        "",
+    ]
+    for g in published:
+        title = g["title"].replace("[", "\\[").replace("]", "\\]")
+        lines.append(f"- [{title}]({SITE['url']}{g['path']}): {g['description']}")
+    lines.append("")
+    (out_dir / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
 
 
 # ---------------------------------------------------------------------------
@@ -445,6 +572,7 @@ def build(include_drafts=False):
     entries += [g for g in guides if not g["draft"]]
     entries.sort(key=lambda e: (e["path"] != "/", e["path"]))
     build_sitemap(entries, out_dir)
+    build_llms_txt(guides, out_dir)
 
     if not SITE["support_email_ready"]:
         print(f"  TODO: {SITE['support_email']} mailbox is not set up yet "

@@ -9,7 +9,7 @@ draft: false
 ---
 Return a Best Buy gift with no proof of purchase and Best Buy says you get **store credit**, the return **may be denied or limited**, and **sales tax and fees will not be reimbursed**, per its [Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014). At Target you may get a merchandise return card instead of cash, and at Walmart a non-receipted return needs a government photo ID. This guide covers gift returns with and without a gift receipt at Target, Walmart, Amazon, Best Buy and Costco: what you get back, what ID is required and how to improve your odds. Every detail comes from official store pages, linked in [Sources](#sources).
 
-**Last checked: Nov 6, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Target, Walmart, Amazon, Best Buy, Costco or Kohl's.
+**Last checked: Nov 16, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Target, Walmart, Amazon, Best Buy, Costco or Kohl's.
 
 ## Store-by-store: gift receipt vs no proof
 

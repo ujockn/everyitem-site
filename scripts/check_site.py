@@ -11,9 +11,14 @@ It checks that:
   - titles and descriptions are unique
   - HTML tags are properly opened/closed and ids are not duplicated
   - JSON-LD structured data is valid JSON
+  - published guides have Article, BreadcrumbList and a FAQPage that matches the visible FAQ
+  - /guides/ has CollectionPage/ItemList structured data
+  - dateModified matches the visible Last checked <time datetime>
+  - llms.txt exists
   - every URL in sitemap.xml exists
 Exits with an error code if anything is wrong.
 """
+import html
 import json
 import re
 import sys
@@ -94,6 +99,91 @@ def target_for(path):
     return p
 
 
+def ld_objects(blocks):
+    objs = []
+    for block in blocks:
+        data = json.loads(block)
+        if isinstance(data, list):
+            objs.extend(data)
+        elif isinstance(data, dict):
+            if "@graph" in data:
+                objs.extend(data["@graph"])
+            else:
+                objs.append(data)
+    return objs
+
+
+def types_of(obj):
+    t = obj.get("@type")
+    if isinstance(t, list):
+        return t
+    return [t] if t else []
+
+
+def has_type(objs, typ):
+    return next((o for o in objs if typ in types_of(o)), None)
+
+
+def strip_tags(html):
+    return re.sub(r"<[^>]+>", "", html)
+
+
+def norm_space(text):
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def visible_faqs(html):
+    section = re.search(r'<section class="faq"[^>]*>(.*?)</section>', html, re.S)
+    if not section:
+        return []
+    items = re.findall(
+        r'<div class="faq-item"><h3[^>]*>(.*?)</h3>(.*?)</div>', section.group(1), re.S)
+    return [(norm_space(strip_tags(q)), norm_space(strip_tags(a))) for q, a in items]
+
+
+def check_structured_data(rel, parser, html, problems):
+    try:
+        objs = ld_objects(parser.jsonld)
+    except json.JSONDecodeError:
+        return  # the generic JSON-LD parse check already recorded this
+    if rel == "/guides/":
+        collection = has_type(objs, "CollectionPage") or has_type(objs, "ItemList")
+        if not collection:
+            problems.append(f"{rel}: missing CollectionPage or ItemList JSON-LD")
+        return
+    if re.fullmatch(r"/guides/[^/]+/", rel):
+        article = has_type(objs, "Article") or has_type(objs, "BlogPosting")
+        if not article:
+            problems.append(f"{rel}: missing Article JSON-LD")
+        else:
+            for key in ("headline", "datePublished", "dateModified", "author", "publisher"):
+                if not article.get(key):
+                    problems.append(f"{rel}: Article JSON-LD is missing {key}")
+            time_el = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})"', html)
+            if time_el and article.get("dateModified") != time_el.group(1):
+                problems.append(
+                    f"{rel}: dateModified {article.get('dateModified')!r} does not match "
+                    f"the visible Last checked date {time_el.group(1)}")
+        if not has_type(objs, "BreadcrumbList"):
+            problems.append(f"{rel}: missing BreadcrumbList JSON-LD")
+        visible = visible_faqs(html)
+        faq_page = has_type(objs, "FAQPage")
+        if visible and not faq_page:
+            problems.append(f"{rel}: visible FAQ is missing FAQPage JSON-LD")
+        elif faq_page:
+            entities = faq_page.get("mainEntity") or []
+            schema_faqs = []
+            for ent in entities:
+                name = norm_space(ent.get("name") or "")
+                answer = ent.get("acceptedAnswer") or {}
+                text = norm_space(answer.get("text") or "")
+                schema_faqs.append((name, text))
+            if schema_faqs != visible:
+                problems.append(
+                    f"{rel}: FAQPage JSON-LD does not match the visible FAQ "
+                    f"({len(schema_faqs)} schema vs {len(visible)} visible)")
+
+
 def main():
     if not OUT.exists():
         sys.exit(f"{OUT} does not exist - run python3 build.py first.")
@@ -103,10 +193,12 @@ def main():
         if f.parent == OUT and f.name.startswith("google") and f.read_text(encoding="utf-8").startswith("google-site-verification:"):
             continue
         parser = Page()
-        parser.feed(f.read_text(encoding="utf-8"))
+        html = f.read_text(encoding="utf-8")
+        parser.feed(html)
         parser.close()
         rel = "/" + str(f.relative_to(OUT)).replace("index.html", "")
         pages[rel] = parser
+        check_structured_data(rel, parser, html, problems)
         for e in parser.errors:
             problems.append(f"{rel}: {e}")
         if parser.stack:
@@ -161,6 +253,13 @@ def main():
                 problems.append(f"sitemap.xml lists a missing page: {loc}")
     if not (OUT / "robots.txt").exists():
         problems.append("robots.txt is missing")
+    llms = OUT / "llms.txt"
+    if not llms.exists():
+        problems.append("llms.txt is missing")
+    else:
+        first = llms.read_text(encoding="utf-8").lstrip("\ufeff").splitlines()[:1]
+        if first != ["# Every Item"]:
+            problems.append("llms.txt does not start with the '# Every Item' heading")
 
     print(f"Checked {len(pages)} HTML pages in {OUT.name}/")
     if problems:

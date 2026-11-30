@@ -2,7 +2,8 @@
 title: Target Return Policy: Return Windows, Receipts and Exceptions
 seo_title: Target Return Policy: Days, Receipts & Exceptions | Every Item
 description: How many days you have to return to Target, the 1-year Target brand rule, electronics and Apple windows, no-receipt returns, refunds and final sale items.
-updated: 2026-11-02
+updated: 2026-11-03
+published: 2026-11-02
 category: Store return policies
 quick_answer: Most items sold by Target can be returned within 90 days, and Target Owned Brand items within one year with a receipt. Electronics get 30 days, and Apple, Beats and mobile phones get 14. Target Circle Card holders and Target Circle 360 members get an extra 30 days on nearly all items.
 ---
