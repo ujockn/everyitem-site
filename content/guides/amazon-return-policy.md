@@ -91,6 +91,8 @@ Amazon issues the refund once it (or the third-party seller) receives the item a
 | Prepaid credit card | Up to 30 days, depending on the issuer |
 | Promotional certificate | No refund issued |
 
+If you paid with a gift card or prepaid card, see [where the refund goes when you return something you bought with a gift card](/guides/return-item-bought-with-gift-card/).
+
 **Third-party sellers** that ship their own items handle their own returns. Amazon says they must give you a US return address, a prepaid return label, or a full refund without asking for the item back.
 
 ## How to never miss the Amazon return window

@@ -68,7 +68,7 @@ You can't return the card, but don't throw the receipt away:
 1. **Replacing a lost or stolen card.** Best Buy only replaces one with proof of purchase. Other issuers may ask for the same.
 2. **Reporting a scam.** If someone talked you into buying a gift card and reading them the number, contact the card's issuer right away with the card and the receipt, then report it at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/). Best Buy's terms warn never to share a gift card number or PIN with someone you don't know.
 3. **Proving the purchase date and amount** if the card never activated or shows the wrong balance.
-4. **Returning things you buy with the card.** The refund usually goes back to a gift card (Target issues a new eGiftCard; Best Buy credits your gift card or issues a new one), so keep that receipt with the item's receipt.
+4. **Returning things you buy with the card.** The refund usually goes back to a gift card (Target issues a new eGiftCard; Best Buy credits your gift card or issues a new one), so keep that receipt with the item's receipt. Store-by-store details are in [returning something you bought with a gift card](/guides/return-item-bought-with-gift-card/).
 
 ## Bought a gift card by mistake? What to do
 
@@ -123,7 +123,7 @@ Under federal rules, gift card funds must last at least five years, and inactivi
 
 ### What happens if I return something I bought with a gift card?
 
-You usually get the refund on a gift card, not cash. Target issues a new Target eGiftCard, Best Buy credits your gift card (or a new one) within 30 minutes of receiving the return, and Walmart refunds to a Walmart Gift Card or Walmart Balance.
+You usually get the refund on a gift card, not cash. Target issues a new Target eGiftCard, Best Buy credits your gift card (or a new one) within 30 minutes of receiving the return, and Walmart refunds to a Walmart Gift Card or Walmart Balance. For Amazon, Target, Walmart, Best Buy and Costco together, see [returning something you bought with a gift card](/guides/return-item-bought-with-gift-card/).
 
 ### Can a lost or stolen gift card be replaced?
 

@@ -90,7 +90,7 @@ When you return an item you paid for with one of these cards, the refund normall
 - Target's returns page says refunds for purchases made with a third-party gift card are **reloaded onto that gift card**.
 - The Amex agreement says a merchant's credit can take **up to seven days** to show in the balance. Vanilla's says the credit may not be available for a number of days after the refund.
 
-So don't toss an "empty" gift card until the item's return window has closed. Our guides to [Target's return policy](/guides/target-return-policy/), [Walmart's return policy](/guides/walmart-return-policy/) and [holiday return deadlines for 2026](/guides/holiday-return-deadlines-2026/) show how long that is.
+So don't toss an "empty" gift card until the item's return window has closed. Our guides to [Target's return policy](/guides/target-return-policy/), [Walmart's return policy](/guides/walmart-return-policy/) and [holiday return deadlines for 2026](/guides/holiday-return-deadlines-2026/) show how long that is. For store-by-store details on where the refund goes, see [returning something you bought with a gift card](/guides/return-item-bought-with-gift-card/).
 
 ## What to keep so a refund is possible
 
@@ -153,4 +153,4 @@ Not like a credit card. The Amex agreement says you can't stop payment or open a
 
 ### Where does my refund go if I return something I bought with a Visa gift card?
 
-Usually back onto the same gift card. Visa says to keep the card for returns, Mastercard says returned merchandise is credited to the card, and Target reloads third-party gift card refunds onto the card. It can take several days to show.
+Usually back onto the same gift card. Visa says to keep the card for returns, Mastercard says returned merchandise is credited to the card, and Target reloads third-party gift card refunds onto the card. It can take several days to show. More store-by-store detail is in [returning something you bought with a gift card](/guides/return-item-bought-with-gift-card/).
