@@ -2,20 +2,20 @@
 title: Costco Price Adjustment Policy: 30 Days, Black Friday and How to Ask
 seo_title: Costco Price Adjustment Policy: The 30-Day Rules | Every Item
 description: Costco refunds its own price drops within 30 days. How to ask at the warehouse or on Costco.com, the Black Friday promo rule, exclusions and proof.
-updated: 2026-11-23
+updated: 2026-12-02
 category: Store return policies
 quick_answer: If Costco lowers its own price within 30 days of your purchase, you can ask for the difference back. For sale-dated deals such as Holiday Savings and Black Friday, you must also ask before the promotion ends. Warehouse buys are handled at the Returns counter of the warehouse where you bought; Costco.com orders go through the online Request a Price Match form. Costco doesn't match other stores.
 draft: false
 ---
-Costco's Black Friday deals for 2026 are valid only from **Nov. 27 to Nov. 30**, according to its [Holiday Savings page](https://www.costco.com/o/-/holiday-savings), and Costco says a price adjustment request made after a promotion ends may be denied. So if something you bought earlier this month shows up in that sale, you have four days, not 30, to get the difference back. Here's how Costco's price adjustment policy works, step by step, for warehouse and Costco.com purchases. Every rule below comes from Costco's own help pages, linked in [Sources](#sources).
+If Costco lowers its own price within 30 days of your purchase, you can ask for the difference back, according to its [price match page](https://customerservice.costco.com/app/answers/answer_view/a_id/628). For items with specific sale dates, such as Holiday Savings promotions, Costco wants the request **within both the active promotional dates and 30 days of the purchase date**, and may deny a request made after the promotion ends. Here's how the policy works, step by step, for warehouse and Costco.com purchases. Every rule below comes from Costco's own help pages, linked in [Sources](#sources).
 
-**Last checked: Nov 23, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Costco or Citi. Costco says it may restrict this policy and can deny any request, so confirm on the official page before you rely on a date.
+**Last checked: Dec 2, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Costco or Citi. Costco says it may restrict this policy and can deny any request, so confirm on the official page before you rely on a date.
 
 Comparing several stores? Our [price adjustment policies overview](/guides/price-adjustment-policies/) covers Target, Best Buy, Home Depot, Walmart and Amazon too. This page is only about Costco.
 
 ## Costco's price adjustment rules at a glance
 
-Costco calls it a "price match" on its [help page](https://customerservice.costco.com/app/answers/answer_view/a_id/628), but it only covers Costco's own prices dropping after you buy, which most shoppers call a price adjustment. The page was last revised Nov. 20, 2026.
+Costco calls it a "price match" on its [help page](https://customerservice.costco.com/app/answers/answer_view/a_id/628), but it only covers Costco's own prices dropping after you buy, which most shoppers call a price adjustment. The page was last revised Nov. 30, 2026.
 
 | Question | What Costco says |
 | --- | --- |
@@ -24,7 +24,7 @@ Costco calls it a "price match" on its [help page](https://customerservice.costc
 | Which lower prices count? | Costco's own. Costco doesn't match other businesses or retailers |
 | Online vs warehouse | Costco.com orders aren't matched to warehouse prices |
 | Where to ask | Warehouse buys: the Returns counter where you bought. Costco.com orders: the online form |
-| How you're paid (online) | Credit to your original form of payment, typically 5 to 10 business days after approval |
+| How you're paid (online) | Credit to your original form of payment, typically 7 to 10 business days after approval |
 | Not eligible | Precious metals. Resellers only get promotional prices bought during the promotion |
 | Quantity limits | If a promotion has an item limit, only that many units qualify |
 
@@ -42,24 +42,19 @@ If you lost the paper receipt, Costco shows up to two years of in-warehouse rece
 
 1. **Check your order first.** Costco suggests confirming the promotional price wasn't already taken off your order.
 2. **Open the [Costco price match page](https://customerservice.costco.com/app/answers/answer_view/a_id/628)** and select **Request a Price Match**, then fill in the form.
-3. **Wait for approval.** Once approved, Costco says credits typically reach your original form of payment within 5 to 10 business days.
+3. **Wait for approval.** Once approved, Costco says credits typically reach your original form of payment within 7 to 10 business days.
 
 One catch: you can't use a lower **warehouse** price for an online order. Costco says its online prices include shipping and handling that don't apply in the warehouse, and its [online vs warehouse prices page](https://customerservice.costco.com/app/answers/detail/a_id/691) adds that warehouse-only promotions can make prices differ.
 
-## Black Friday and Holiday Savings: the promotion-date rule
+## Dated promotions, including Holiday Savings and Black Friday
 
-This is the rule that trips people up in November. For items with specific sale dates, such as Holiday Savings promotions, Costco wants the request **within both the promotion dates and 30 days of purchase**, and may deny requests made after the promotion ends.
+This is the rule that trips people up around holiday sales. For items with specific sale dates, such as Holiday Savings promotions, Costco's [price match page](https://customerservice.costco.com/app/answers/answer_view/a_id/628) wants the request **within both the active promotional dates and 30 days of purchase**, and may deny requests made after the promotion ends.
 
-Costco's [Holiday Savings page](https://www.costco.com/o/-/holiday-savings) says this year's savings run Oct. 30 to Nov. 30, 2026, with dates that vary by item. The Black Friday group is valid Nov. 27 to Nov. 30, and the whole event ends Nov. 30.
+**Example (dates only):** you buy a vacuum at the warehouse on Nov. 10. Your 30 days run to about Dec. 10. If that vacuum then appears in a dated promotion that ends Nov. 30, ask by **Nov. 30**, while the promotion is still running, or Costco may say no. Costco doesn't spell out how it counts the 30 days, so don't cut it close.
 
-**Example (dates only):** you buy a vacuum at the warehouse on Nov. 10. Your 30 days run to about Dec. 10. But if that vacuum is in the Nov. 27 to 30 Black Friday deals, ask by **Nov. 30**, while the promotion is still running, or Costco may say no. Costco doesn't spell out how it counts the 30 days, so don't cut it close.
+**Item limits still apply.** If the deal says "Limit 5," only up to 5 units qualify for an adjustment, per the same price match page.
 
-Two more holiday details from Costco's price match page:
-
-- **Item limits still apply.** If the deal says "Limit 5," only up to 5 units qualify for an adjustment.
-- **The $50 off $500 Costco.com offer** doesn't apply to items bought before Nov. 16, 2026.
-
-The Holiday Savings page shows warehouse pricing and says online pricing may differ. A warehouse deal won't lower a Costco.com order.
+A warehouse deal won't lower a Costco.com order. Costco's price match page says it doesn't match warehouse prices for Costco.com purchases, because online prices include shipping and handling that don't apply in the warehouse. Its [online vs warehouse prices page](https://customerservice.costco.com/app/answers/detail/a_id/691) adds that warehouse-only promotions can make prices differ.
 
 ## What Costco won't adjust
 
@@ -92,10 +87,9 @@ Every Item, our iPhone app (<a href="https://apps.apple.com/app/id6829561211">av
 
 ## Sources
 
-All checked on Nov 23, 2026:
+All checked on Dec 2, 2026:
 
-- [Costco: Price Match - Costco.com Orders](https://customerservice.costco.com/app/answers/answer_view/a_id/628) (version 30.0, published Nov 20, 2026): the 30-day window, the promotion-dates rule, resellers and item limits, no competitor or warehouse-to-online matching, the $50 off $500 note, precious metals, how to request online and in the warehouse, credit timing, tires and wheels, and Special Order Kiosk rules.
-- [Costco: Holiday Savings](https://www.costco.com/o/-/holiday-savings): savings valid Oct. 30 to Nov. 30, 2026 with dates varying by item, Black Friday deals valid Nov. 27 to 30, warehouse pricing shown, item limits.
+- [Costco: Price Match - Costco.com Orders](https://customerservice.costco.com/app/answers/answer_view/a_id/628) (version 32.0, published Nov. 30, 2026): the 30-day window, the promotion-dates rule for items with specific sale dates such as Holiday Savings promotions, resellers and item limits, no competitor or warehouse-to-online matching, precious metals, how to request online and in the warehouse, credit timing (typically 7 to 10 business days), tires and wheels, and Special Order Kiosk rules.
 - [Costco: Are warehouse and online prices the same?](https://customerservice.costco.com/app/answers/detail/a_id/691) (published May 28, 2026): why online and warehouse prices differ.
 - [Costco: How do I view my receipts for in-warehouse purchases?](https://customerservice.costco.com/app/answers/detail/a_id/10306) (published Mar 10, 2026): two years of warehouse receipts online and how to find them.
 - [Costco: How do I check warehouse inventory and prices?](https://customerservice.costco.com/app/answers/detail/a_id/1015066/) (published Jan 6, 2026): checking warehouse prices in the app or by chat.
@@ -110,7 +104,7 @@ All checked on Nov 23, 2026:
 
 ### Does Costco price adjust Black Friday deals?
 
-Yes, if you bought the item within the last 30 days and you ask while the deal is running. Costco's 2026 Black Friday deals are valid Nov. 27 to Nov. 30, and Costco says requests after a promotion ends may be denied.
+Yes, if you bought the item within the last 30 days and you ask while the deal is running. Costco may deny requests made after a promotion ends, so use the dates on the current promotion, not the 30-day window alone.
 
 ### Does Costco price match other stores?
 
@@ -126,7 +120,7 @@ No. Costco doesn't match warehouse prices for Costco.com purchases, because onli
 
 ### How does Costco pay a price adjustment?
 
-For Costco.com orders, approved credits typically go to your original form of payment within 5 to 10 business days. Costco's page doesn't say how warehouse adjustments are paid, so ask at the Returns counter.
+For Costco.com orders, approved credits typically go to your original form of payment within 7 to 10 business days. Costco's page doesn't say how warehouse adjustments are paid, so ask at the Returns counter.
 
 ### What if it's been more than 30 days?
 

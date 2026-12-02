@@ -29,7 +29,7 @@ Keep the receipt **until the return window closes**, including any extended holi
 
 ## Receipts for warranties
 
-Manufacturers usually ask for proof of purchase showing the date and seller. Keep the receipt for the **full warranty period**. Keep it longer if you bought a protection plan, since those often run past the manufacturer's warranty. Store it with the model and serial number so a claim takes minutes, not an afternoon.
+Manufacturers usually ask for proof of purchase showing the date and seller. Keep the receipt for the **full warranty period**. Keep it longer if you bought a protection plan, since those often run past the manufacturer's warranty. Store it with the model and serial number so a claim takes minutes, not an afternoon. If you've already lost it, see [what counts as proof for a warranty claim without a receipt](/guides/warranty-claim-without-receipt/).
 
 ## Receipts for home and renters insurance
 

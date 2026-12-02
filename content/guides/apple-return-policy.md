@@ -120,7 +120,7 @@ Opened AirPods, iPads and other gadgets have their own quirks at each store; our
 
 Fourteen days goes fast, especially with gifts and holiday deliveries. Write down the delivery date, not the order date, and keep the order confirmation. If you already missed it, our [missed return window guide](/guides/missed-return-window/) covers what you can still try.
 
-The receipt matters after the return window too. Apple's [one-year limited warranty](https://www.apple.com/legal/warranty/products/ios-warranty-document-us.html) for iPhone and iPad runs from the date of original retail purchase, so the receipt is how you prove when that was. Our guide to [how long to keep receipts](/guides/how-long-to-keep-receipts/) covers the rest.
+The receipt matters after the return window too. Apple's [one-year limited warranty](https://www.apple.com/legal/warranty/products/ios-warranty-document-us.html) for iPhone and iPad runs from the date of original retail purchase, so the receipt is how you prove when that was. If you don't have it, see [warranty claims without a receipt](/guides/warranty-claim-without-receipt/). Our guide to [how long to keep receipts](/guides/how-long-to-keep-receipts/) covers the rest.
 
 Every Item, our iPhone app (<a href="https://apps.apple.com/app/id6829561211">available on the App Store</a>), is built for this: save the Apple order confirmation or receipt, note the return deadline and warranty date, and get a reminder before the window closes. It's free for unlimited items, needs no account, and your data stays on your phone.
 
