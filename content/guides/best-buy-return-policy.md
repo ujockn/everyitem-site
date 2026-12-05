@@ -12,7 +12,7 @@ This guide explains Best Buy's return policy in plain English: how many days you
 
 For a side-by-side look at Amazon, Target, Walmart, Best Buy, Costco, Apple and Lowe's, including 2026 holiday dates, see [return windows compared](/guides/return-windows-compared/).
 
-For TVs, cameras, appliances and game consoles, see [Best Buy's return rules by product](/guides/best-buy-return-policy-by-product/). For phones, cellular tablets and the $45 restocking fee, see the [Best Buy phone return policy](/guides/best-buy-phone-return-policy/).
+For TVs, cameras, appliances and game consoles, see [Best Buy's return rules by product](/guides/best-buy-return-policy-by-product/). For phones, cellular tablets and the $45 restocking fee, see the [Best Buy phone return policy](/guides/best-buy-phone-return-policy/). For laptops, tablets, monitors and headphones, see the [Best Buy laptop return policy](/guides/best-buy-laptop-return-policy/).
 
 Phones and other activatable devices get **14 days** from the day you receive them (**30 days** for Verizon), a **$45** restocking fee applies to opened devices except prepaid phones, and if you paid more than $800 in cash Best Buy refunds you by check within 10 business days (otherwise it reimburses you in the same way you paid).
 
