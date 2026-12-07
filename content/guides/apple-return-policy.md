@@ -1,13 +1,13 @@
 ---
 title: Apple Return Policy: 14 Days, Holiday Returns and Price Drops
-seo_title: Apple Return Policy: 14 Days, Holiday Window | Every Item
+seo_title: Apple Holiday Return Policy 2026: Until Jan. 8, 2027 | Every Item
 description: Apple gives you 14 days from delivery to return. Holiday 2026 orders received Nov. 6 to Dec. 25 go back by Jan. 8, 2027. Price drops, gifts and refunds.
 updated: 2026-11-16
 category: Store return policies
 quick_answer: You have 14 calendar days from the day you receive a product to return it to Apple, with everything that came in the box. For the 2026 holidays, eligible Apple Store Online purchases received between Nov. 6 and Dec. 25, 2026 can go back through Jan. 8, 2027, except iPhones financed through T-Mobile or Verizon and iPads financed through Verizon. Apple only takes back items bought from Apple, and its 14-day price protection doesn't cover Black Friday or other special sales events.
 draft: false
 ---
-Apple gives you **14 calendar days** from the day a product arrives to send it back, according to its [Returns & Refunds page](https://www.apple.com/shop/help/returns_refund). Amazon gives most items 30 days and Target gives most items 90, so Apple's clock runs out much sooner. And if the price drops during a Black Friday event, Apple's price protection won't refund the difference, per its [U.S. Sales and Refund Policy](https://www.apple.com/legal/sales-support/sales-policies/retail_us.html). The good news for this season: most things you get from Apple's online store between now and Christmas can go back until **Jan. 8, 2027**. This guide covers the window, the holiday dates, price drops, gift returns, refunds and what to do before you hand a device back. Every detail comes from Apple's official pages, linked in [Sources](#sources).
+Apple's holiday return policy 2026 lets eligible Apple Store Online orders received between Nov. 6 and Dec. 25 go back through **Jan. 8, 2027**; otherwise you have **14 calendar days** from the day a product arrives, according to its [Returns & Refunds page](https://www.apple.com/shop/help/returns_refund). Amazon gives most items 30 days and Target gives most items 90, so Apple's clock runs out much sooner. And if the price drops during a Black Friday event, Apple's price protection won't refund the difference, per its [U.S. Sales and Refund Policy](https://www.apple.com/legal/sales-support/sales-policies/retail_us.html). This guide covers the window, the holiday dates, price drops, gift returns, refunds and what to do before you hand a device back. Every detail comes from Apple's official pages, linked in [Sources](#sources).
 
 **Last checked: November 16, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Apple. This is general information for purchases in the U.S., not legal advice.
 
