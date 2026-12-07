@@ -13,7 +13,7 @@ The short answer: **a lost receipt doesn't automatically mean you've lost the wa
 
 **Last checked: December 2, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by the FTC, Apple, Samsung, Logitech, Fjällräven, Best Buy or Amazon. This is general information, not legal advice. Warranty terms and state laws vary, so read your product's warranty and check the official page before you rely on it.
 
-Trying to **return** something rather than get it repaired? That works differently; see [returning without a receipt](/guides/return-without-receipt/) and [returning a gift without a receipt](/guides/return-gift-without-receipt/).
+Trying to **return** something rather than get it repaired? That works differently; see [returning without a receipt](/guides/return-without-receipt/) and [returning a gift without a receipt](/guides/return-gift-without-receipt/). If the manufacturer's warranty has already ended, some credit cards add extra time; see [how to claim a credit card extended warranty](/guides/credit-card-extended-warranty/).
 
 ## Why the receipt matters for a warranty
 
