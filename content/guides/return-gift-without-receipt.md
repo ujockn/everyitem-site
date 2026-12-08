@@ -107,7 +107,7 @@ Usual windows otherwise: 90 days at Target, Walmart and Kohl's (120 with a Kohl'
 
 ## Practical tips before you go
 
-1. **Ask the giver for a gift receipt, packing slip, order number or the card used.** That single ask is the difference between a GiftCard and a limited no-proof return at most of these stores.
+1. **Ask the giver for a gift receipt, packing slip, order number or the card used.** That single ask is the difference between a GiftCard and a limited no-proof return at most of these stores. If you're the giver and forgot to include one, see [how to get a gift receipt](/guides/how-to-get-a-gift-receipt/).
 2. **Keep the box unopened until you're sure.** Opened gifts can be denied at Target, can trigger Amazon damage fees, and can trigger Best Buy restocking fees on cameras and some devices. See [returning opened items](/guides/can-you-return-opened-items/).
 3. **Check the holiday deadline for the purchase date, not the unwrapping date.** Our [holiday return deadlines for 2026](/guides/holiday-return-deadlines-2026/) guide lists each store's purchase window and last day.
 4. **Bring government photo ID** if you have no receipt at Walmart or Target (merchandise return card), and an email address if Best Buy asks for one.

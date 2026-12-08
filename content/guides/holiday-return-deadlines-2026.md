@@ -131,7 +131,7 @@ If you're the one holding an unwanted present, the receipt matters as much as th
 
 Practical tips:
 
-- **Ask for a gift receipt when you buy**, or when you give. It proves the purchase date, which decides which window applies.
+- **Ask for a gift receipt when you buy**, or when you give. It proves the purchase date, which decides which window applies. If you didn't get one at checkout, see [how to get a gift receipt after you buy](/guides/how-to-get-a-gift-receipt/).
 - **Keep gifts unopened if you're not sure.** Many policies treat opened items differently. Read our guide on [returning opened items](/guides/can-you-return-opened-items/).
 - **Mind the early buyers.** A present bought before a store's start date (for example, Amazon on Oct. 30) misses the extension, so tell the recipient to return it early.
 
