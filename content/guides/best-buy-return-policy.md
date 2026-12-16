@@ -2,13 +2,17 @@
 title: Best Buy Return Policy: Return Windows, Fees and Exceptions
 seo_title: Best Buy Return Policy: How Many Days and Fees | Every Item
 description: How many days you have to return to Best Buy, what members get, restocking fees on phones and cameras, no-receipt returns and items you can't return.
-updated: 2026-11-02
+updated: 2026-12-16
 category: Store return policies
-quick_answer: Most Best Buy purchases can be returned within 15 days, or 60 days if you're a paid My Best Buy Plus or Total member. Phones and other activatable devices get 14 days for everyone (30 days for Verizon devices). The clock starts the day you receive the item, and some opened items carry a $45 or 15% restocking fee. For the 2026 holidays, most purchases made Oct. 30 through Dec. 31 can be returned through Jan. 15, 2027.
+quick_answer: Most Best Buy purchases can be returned or exchanged within 15 days of the day you receive them, or 60 days for paid My Best Buy Plus and Total members. For the 2026 holidays, most purchases made Oct. 30 through Dec. 31 can come back through Jan. 15, 2027. Phones and other activatable devices get 14 days (30 for Verizon), and some opened items carry a $45 or 15% restocking fee.
 ---
-This guide explains Best Buy's return policy in plain English: how many days you get, what a membership changes, when you pay a restocking fee, and what you can't return. Every detail comes from Best Buy's official pages, linked in [Sources](#sources). Policies change, so check the official page before you rely on it.
+Miss Best Buy's return window by a day, or open the wrong kind of item, and getting your money back gets harder or more expensive. Best Buy's [Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014) keeps **$45** when you return an opened phone and **15% of the price** on an opened camera, drone or projector, and a return without proof of purchase gets store credit with no sales tax back.
 
-**Last checked: Nov 2, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Best Buy.
+**The short answer: you get 15 days from the day you receive most items, 60 days if you pay for My Best Buy Plus or Total, and 14 days for phones. Most things bought Oct. 30 through Dec. 31, 2026 can come back through Jan. 15, 2027.** The same windows cover exchanges.
+
+Below: how many days you get, what to do if you're past 15 days, gifts, exchanges, restocking fees and what you can't return. Every detail comes from Best Buy's official pages, linked in [Sources](#sources). Policies change, so check the official page before you rely on it.
+
+**Last checked: Dec 16, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Best Buy.
 
 For a side-by-side look at Amazon, Target, Walmart, Best Buy, Costco, Apple and Lowe's, including 2026 holiday dates, see [return windows compared](/guides/return-windows-compared/).
 
@@ -34,6 +38,7 @@ According to [Best Buy's Return & Exchange Policy](https://www.bestbuy.com/site/
 
 A few things to notice:
 
+- **Most gadgets follow the standard window.** TVs, laptops, game consoles, toys and VR headsets such as the Meta Quest 3 aren't named in the policy, so they get 15 days (60 for Plus and Total members) and aren't on the restocking fee list. Connected devices like a VR headset must be wiped and unlinked from your account first.
 - **The 60-day window is only for paid members.** Best Buy's membership page lists three levels: a free My Best Buy account, My Best Buy Plus and My Best Buy Total. The 60-day return window is a Plus and Total benefit. A free account gets the standard 15 days.
 - **Membership doesn't help with phones.** Activatable devices stay at 14 days for members too.
 - **Marketplace items don't get the member extension.** Products shipped from or sold by third-party Marketplace Sellers follow the standard return policy unless the listing says otherwise.
@@ -50,7 +55,39 @@ Yes. Best Buy's [Return & Exchange Policy](https://www.bestbuy.com/site/help-top
 | Activatable devices (cell phones, cellular tablets, mobile hotspots, cellular wearables) | 14 days (30 days for Verizon activatable devices) |
 | Holiday decorations (artificial trees, lights, decorations) | 15 days |
 
-Best Buy counts the day you get the product as day 1. The holiday extension **doesn't apply** to items bought with a third-party contract, such as activatable devices and AppleCare+ plans, or to holiday decorations. Best Buy says restocking fees, nonreturnable products and the rest of its return policy still apply.
+Best Buy counts the day you get the product as day 1. The extension covers exchanges as well as returns, and Best Buy's [holiday shopping page](https://www.bestbuy.com/site/misc/shop-confidently-holiday/pcmcat1584713369767.c?id=pcmcat1584713369767) repeats the Jan. 15 and Jan. 31 dates. The holiday extension **doesn't apply** to items bought with a third-party contract, such as activatable devices and AppleCare+ plans, or to holiday decorations. Best Buy says restocking fees, nonreturnable products and the rest of its return policy still apply.
+
+For every store's 2026 holiday dates in one place, see [holiday return deadlines 2026](/guides/holiday-return-deadlines-2026/).
+
+## Can you return to Best Buy after 15 days?
+
+Usually not, unless one of these applies. Best Buy's policy has no late-return option, so check these before you give up:
+
+1. **Count from the right day.** Day 1 is the day you received the item, not the day you ordered it. A delivery that took a week buys you a week.
+2. **Check the purchase date.** Most things bought Oct. 30 through Dec. 31, 2026 can come back through **Jan. 15, 2027** (Jan. 31 for Plus and Total members who bought by Dec. 3), even if 15 days have passed. Phones, AppleCare+ and holiday decorations are excluded.
+3. **Check your membership.** Paid My Best Buy Plus and Total members get **60 days** on most products bought from Best Buy, but not on Marketplace items. Best Buy's pages don't say whether joining after you buy extends a past purchase, so ask before paying for a membership just for that.
+4. **Check the item.** Litter boxes get 90 days, hearing aids and pet training devices 60, Microsoft Office 30, and Verizon activatable devices 30.
+5. **If it's broken, it's a warranty question.** Best Buy replaces damaged, defective or wrong items during the return period. After that, go to the manufacturer's warranty (see [how to make a warranty claim without a receipt](/guides/warranty-claim-without-receipt/)) or a Best Buy Protection or AppleCare+ plan if you have one. My Best Buy Total includes protection on eligible purchases while your membership is active, according to Best Buy's membership page.
+6. **Check your credit card.** Some cards add return protection or an extended warranty. See [credit card extended warranty](/guides/credit-card-extended-warranty/) and [what to do if you missed a return window](/guides/missed-return-window/).
+
+## Returning a gift to Best Buy
+
+Best Buy's policy treats gifts in two ways:
+
+- **Returned in a Best Buy store:** you get **store credit for the purchase price**.
+- **Returned by mail:** the refund goes to the **person who bought the gift**, and Best Buy emails them.
+- **Bought from a Marketplace Seller:** Best Buy says the person who bought the gift is credited and emailed.
+
+The gift has to be inside the return window, which for most gifts bought Oct. 30 through Dec. 31, 2026 runs through Jan. 15, 2027. Phones and other activatable devices keep their 14 days. A receipt or gift receipt makes the return much smoother; see [how to get a gift receipt](/guides/how-to-get-a-gift-receipt/), or [returning a gift without a receipt](/guides/return-gift-without-receipt/) if you have nothing.
+
+## Can you exchange instead of return?
+
+Yes. Best Buy calls its windows "return and exchange" periods, so an exchange follows the same 15, 60, 14 or 30 days, and the holiday extension.
+
+- **Same item:** if you bought it from Best Buy, you can ask for an exchange for the same item instead of a refund.
+- **Damaged, defective or the wrong item:** bring it back during the return period and Best Buy arranges a replacement. To do it by mail, call 1-888-BEST BUY (1-888-237-8289) first.
+- **Opened movies, music, games, software and books** bought from Best Buy can only be exchanged for the identical item.
+- **A different product:** the policy only describes exchanges for the same item. For something else, plan on returning the first item and buying the new one.
 
 ## Restocking fees
 
@@ -72,7 +109,7 @@ Some items can't be returned once opened:
 - Products that interact with bodily fluids
 - SIM kits
 - LEGO products
-- Consumables, including batteries, cleaning agents, filters, health supplements, health test kits, ink and 3D printer filament
+- Consumables, including batteries, cleaning agents, cleaners, oils, fuel, filters, health supplements, health test kits, ink and 3D printer filament
 - Completed services, and delivered home standby generators or whole-home backup systems
 
 Opened physical copies of software, movies, music, video games and books bought from Best Buy can **only be exchanged for the identical item**. From Marketplace Sellers, they're nonreturnable once opened.
@@ -88,6 +125,14 @@ Best Buy lists these as nonreturnable once purchased:
 - Products with a capacity of 300 watt-hours or more, golf carts, utility terrain vehicles, electric bikes, electric mopeds and plumbing items
 
 For services and subscriptions (such as antivirus software and Microsoft 365), Best Buy points to the terms at BestBuy.com/PlanTerms.
+
+## Other rules that can trip you up
+
+- **Bundles:** if you got a discount or a free item for buying things together, you lose that benefit unless you return everything.
+- **Batteries:** an item with a rechargeable battery has to come back with its original battery.
+- **Heavy items:** Best Buy may send you to the manufacturer for some heavy items (it names Burrow, Lovesac, Plunge and Sun Home as examples).
+- **Not really a Best Buy sale:** if you bought from a vendor inside a Best Buy store, the vendor's policy applies. Orders placed on a manufacturer's website and fulfilled by Best Buy follow the manufacturer's policy, and Best Buy Marketplace stores on sites like Amazon or eBay follow that site's policy.
+- **Where to return:** purchases at a Pacific Sales Kitchen and Home store or the Pacific Sales Outlet go back only to those stores, and Magnolia or Premium Design Center products only to Best Buy stores that have one. Orders picked up at a non-Best Buy location, such as a FedEx Office, go back to Best Buy.
 
 ## Returning without a receipt
 
@@ -118,10 +163,11 @@ Every Item, our iPhone app (<a href="https://apps.apple.com/app/id6829561211">av
 
 ## Sources
 
-All checked on Nov 2, 2026:
+All checked on Dec 16, 2026:
 
-- [Best Buy Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014): return windows, the 2026 holiday return period, restocking fees, nonreturnable items, receipts, refunds and how to return.
-- [My Best Buy Memberships](https://www.bestbuy.com/site/misc/my-best-buy/pcmcat309300050007.c?id=pcmcat309300050007): membership levels and the 60-day return benefit for Plus and Total.
+- [Best Buy Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014): return and exchange windows, the 2026 holiday period, restocking fees, nonreturnable items, gifts, exchanges and replacements, bundles, batteries, heavy items, receipts, refunds and how to return. The page shows an effective date of Oct. 30, 2026.
+- [My Best Buy Memberships](https://www.bestbuy.com/site/misc/my-best-buy/pcmcat309300050007.c?id=pcmcat309300050007): membership levels, the 60-day return and exchange benefit for Plus and Total, and protection plans included with Total.
+- [Best Buy: Shop with confidence this season](https://www.bestbuy.com/site/misc/shop-confidently-holiday/pcmcat1584713369767.c?id=pcmcat1584713369767): the Jan. 15 and Jan. 31 holiday return dates.
 - [My Best Buy Plus terms (PDF)](https://storage.bestbuy.com/geeksquad/terms/bestbuy_plus/bby_plus_current_english.pdf): the 60-day period excludes Marketplace Products and keeps the 14-day period for activatable devices.
 
 This guide is not affiliated with Best Buy. Best Buy says it may amend its policy at any time and may test changes in select locations.
@@ -147,6 +193,22 @@ No. The 60-day window is for the paid My Best Buy Plus and My Best Buy Total mem
 ### Does Best Buy extend returns for the holidays in 2026?
 
 Yes. Most Best Buy purchases made Oct. 30 through Dec. 31, 2026 can be returned through January 15, 2027. My Best Buy Plus and Total members get until January 31, 2027 for purchases made Oct. 30 through Dec. 3, 2026, and 60 days for purchases on or after Dec. 4. Activatable devices (14 days, or 30 for Verizon), other items bought with a third-party contract such as AppleCare+, and holiday decorations (15 days) are excluded.
+
+### Can I return something to Best Buy after 15 days?
+
+Only in certain cases. Purchases made Oct. 30 through Dec. 31, 2026 can come back through Jan. 15, 2027; paid Plus and Total members get 60 days; and a few items, like litter boxes (90 days) and Verizon devices (30), have longer windows. Otherwise Best Buy's policy has no late-return option, and a broken item becomes a warranty claim.
+
+### Can I exchange an item at Best Buy instead of returning it?
+
+Yes, within the same return window. If you bought it from Best Buy, you can exchange it for the same item, and damaged or defective items are replaced during the return period. Opened movies, music, games and software can only be swapped for the identical item.
+
+### What happens when I return a gift to Best Buy?
+
+If you return it in a Best Buy store, you get store credit for the purchase price. If you mail it back, Best Buy refunds the person who bought it and emails them. Most gifts bought Oct. 30 through Dec. 31, 2026 can come back through Jan. 15, 2027.
+
+### Is there a restocking fee on a Meta Quest or other VR headset at Best Buy?
+
+VR headsets aren't on Best Buy's restocking fee list, so they follow the standard window (15 days, or 60 for Plus and Total members) with no listed fee. Return it complete, like new and unlinked from your account.
 
 ### Can I return an online Best Buy order to a store?
 
