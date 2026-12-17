@@ -2,13 +2,22 @@
 title: Price Adjustment Policies: Which Stores Refund the Difference?
 seo_title: Price Drop After You Buy? Who Refunds the Difference | Every Item
 description: Price dropped after you bought? Target, Best Buy, Costco and Home Depot may refund the difference. Amazon and Walmart don't. Windows, proof and how to ask.
-updated: 2026-11-04
+updated: 2026-12-17
 category: Store return policies
-quick_answer: Target (14 days, or through Dec. 24, 2026 for holiday buys), Best Buy (during your return window, most holiday buys through Jan. 15, 2027), Costco (30 days) and Home Depot (30 days) have written policies to refund or match their own lower price after you buy. Amazon and Walmart don't publish one for released items, so a return and rebuy is the usual fallback. Always keep your receipt or order number and ask quickly.
+quick_answer: Target (14 days; purchases since Nov. 1 qualify if the price drops by Dec. 24, 2026), Best Buy (your return window; most holiday buys through Jan. 15, 2027), Costco and Home Depot (30 days), and Staples, REI and JCPenney (14 days) have written policies to refund the difference after you buy. Amazon and Walmart don't for released items, so a return and rebuy is the usual fallback. Keep your receipt or order number and ask quickly.
 ---
-A price drop right after you buy can cost you real money, and whether you get it back depends on the store. Costco and Home Depot give you **30 days** to ask, Target gives you **14 days** (longer for holiday purchases), Best Buy ties it to your return window, and Amazon and Walmart.com don't promise anything for items you already bought. This guide covers what each store's official page says about refunding the difference after a price drop, what proof you need and how to ask. Every detail comes from official store and card issuer pages, linked in [Sources](#sources).
+Wait too long and the difference is gone for good: Target, Staples, REI and JCPenney give you 14 days, and Costco says it may turn down a request once a dated sale has ended, even inside its 30 days (all linked in [Sources](#sources)). **The short answer: Costco and Home Depot give you 30 days to ask for a price drop back, Target, Staples, REI and JCPenney give you 14, Best Buy ties it to your return window, and Amazon and Walmart.com don't refund the difference on items you already bought.** This guide covers what each store's official page says, the holiday 2026 deadlines, what proof you need and how to ask.
 
-**Last checked: Nov 4, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Amazon, Target, Walmart, Best Buy, Costco, The Home Depot, Lowe's or Chase. Stores can change these rules at any time, so confirm on the official page before you rely on a date.
+**Last checked: Dec 17, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Amazon, Target, Walmart, Best Buy, Costco, The Home Depot, Lowe's, Staples, REI, JCPenney or Chase. Stores can change these rules at any time, so confirm on the official page before you rely on a date.
+
+## Holiday 2026: the dates that matter now
+
+If you bought something for the holidays and it's cheaper today, these are the official cutoffs:
+
+- **Target:** for purchases made since Nov. 1, 2026, the lower Target price has to show up **on or before Dec. 24, 2026**. After that, the normal 14 days from purchase apply again.
+- **Best Buy:** most items sold and shipped by Best Buy from Oct. 30 to Dec. 31, 2026 can be price matched **through Jan. 15, 2027**. Items bought with a third-party contract (such as cell phones and AppleCare+ plans), holiday decorations and non-returnable products are left out.
+- **Costco:** for items on a dated promotion such as Holiday Savings, ask **while the promotion is still running** and within 30 days of buying.
+- **Staples, REI and JCPenney:** no holiday extension on their pages, so the 14 days run from your purchase date.
 
 ## Price adjustment, price match, price protection: what's the difference?
 
@@ -32,6 +41,9 @@ For West Elm, Pottery Barn, Wayfair and other furniture stores, see [furniture s
 | Best Buy | Yes, if Best Buy's own price drops | During your return and exchange period. Most purchases from Oct. 30 to Dec. 31, 2026 can be matched through Jan. 15, 2027 | Marketplace items, clearance, open-box and refurbished items are excluded. Best Buy.com orders are handled by chat or phone, not in stores |
 | Costco | Yes, if the price drops | 30 days from the purchase date. For sale-dated promotions, you must also ask while the promotion is still running | Warehouse and Costco.com are handled separately. Costco does not match other stores |
 | The Home Depot | Yes, for its own or a matched competitor's lower price | 30 days from the purchase date | Clearance, special orders and items bought during promotional events are excluded |
+| Staples | Yes, for store purchases, if Staples' own price drops | 14 days | Ask at the store's service desk. Timed sales, clearance and Black Friday events excluded |
+| REI | Yes, if REI's own price drops | 14 days | Same product, color and size. REI Outlet excluded |
+| JCPenney | Yes, with a current lower-price ad | 14 days | Advertised prices only. Bring the ad and your receipt |
 | Lowe's | Page says to contact Lowe's and they will review the request | No time limit stated on the official page | The page talks about competitors' lower prices. Black Friday and holiday promotions are excluded |
 | Walmart | No. Store matches are for the time of checkout, and Walmart.com says no | Not applicable | Store matches use the Walmart.com price and exclude Black Friday and Cyber Monday deals |
 | Amazon | No published policy for released items. Only the Pre-order Price Guarantee | Not applicable | Amazon says it doesn't offer price matching compensation |
@@ -79,13 +91,13 @@ Best Buy's [Price Match Guarantee page](https://www.bestbuy.com/site/price-match
 
 ## Costco
 
-Costco's [price match page](https://customerservice.costco.com/app/answers/answer_view/a_id/628) (published May 15, 2026) says purchases that go down in price **within 30 days of the purchase date** are eligible for a price match. It covers Costco's own price drops only. Costco does not match other businesses, and does not match warehouse prices for Costco.com purchases.
+Costco's [price match page](https://customerservice.costco.com/app/answers/answer_view/a_id/628) (version published Dec. 8, 2026) says purchases that go down in price **within 30 days of the purchase date** are eligible for a price match. It covers Costco's own price drops only. Costco does not match other businesses, and does not match warehouse prices for Costco.com purchases.
 
 **Sale-dated promotions.** For items with specific sale dates, such as Holiday Savings promotions, you must ask within both the promotion dates and the 30 days after you bought. Costco says requests made after the promotion ends may be denied. In practice, ask while the sale is still running.
 
 **How to ask:**
 
-- **Costco.com orders:** use the Request a Price Match button on that Costco page and fill in the form. Once approved, Costco says credits typically go to your original form of payment within 5 to 10 business days.
+- **Costco.com orders:** use the Request a Price Match button on that Costco page and fill in the form. Once approved, Costco says credits typically go to your original form of payment within 7 to 10 business days.
 - **Warehouse purchases:** ask at the Returns counter at the warehouse where you bought the item.
 
 Costco says it can deny a price match at its sole discretion, may restrict the policy in the future, and doesn't price match precious metals. The page doesn't list what proof to bring, so take your receipt or order number.
@@ -110,13 +122,27 @@ The [Lowest Price Guarantee page](https://www.lowes.com/l/about/lowest-price-gua
 
 Walmart's [price match policy](https://corporate.walmart.com/policies) (updated June 8, 2023) is about the moment of checkout. In a Walmart store, the customer has to tell the associate the price at checkout, and Walmart matches the identical item's price on Walmart.com. It excludes Walmart.com prices on special events, including clearance, Rollback, Black Friday and Cyber Monday deals, and it excludes Marketplace sellers. The store manager has the final say.
 
-For Walmart.com orders, Walmart says it doesn't offer price matching for "prices for items previously purchased on Walmart.com that have since decreased in price" (see also [Ask Walmart](https://corporate.walmart.com/askwalmart/does-walmart-price-match)). I found no published Walmart policy that refunds the difference after a store purchase either. No published price adjustment policy found as of Nov 4, 2026.
+For Walmart.com orders, Walmart says it doesn't offer price matching for "prices for items previously purchased on Walmart.com that have since decreased in price" (see also [Ask Walmart](https://corporate.walmart.com/askwalmart/does-walmart-price-match)). I found no published Walmart policy that refunds the difference after a store purchase either. No published price adjustment policy found as of Dec 17, 2026.
 
 ## Amazon
 
-Amazon's [Pricing and Price Matching page](https://www.amazon.com/gp/help/customer/display.html?nodeId=TDZ7rEMCXwi0eZtpmR) says Amazon doesn't offer price matching compensation. I found no Amazon help page that promises a refund when the price of a released item drops after you buy it. No published price adjustment policy found as of Nov 4, 2026.
+Amazon's [Pricing and Price Matching page](https://www.amazon.com/gp/help/customer/display.html?nodeId=TDZ7rEMCXwi0eZtpmR) says Amazon doesn't offer price matching compensation. I found no Amazon help page that promises a refund when the price of a released item drops after you buy it. No published price adjustment policy found as of Dec 17, 2026.
 
-The one written guarantee is the [Pre-order Price Guarantee](https://www.amazon.com/gp/help/customer/display.html?nodeId=TNPbc4KswePhOlODdm). It only covers not-yet-released items that show the Pre-order Price Guarantee message on the product page, and only items sold by Amazon.com. For those, you're charged the lowest Amazon.com price between ordering and the end of the release date.
+The one written guarantee is the [Pre-order Price Guarantee](https://www.amazon.com/gp/help/customer/display.html?nodeId=TNPbc4KswePhOlODdm). It only covers not-yet-released items that show the Pre-order Price Guarantee message on the product page, and only items sold by Amazon.com. For physical items, you're charged the lowest Amazon.com price between ordering and the end of the release day.
+
+Amazon's pricing page now points to Alexa for Shopping, which it says can show up to a year of an item's price history and send price alerts. That can tell you a drop happened, but it doesn't change the rule: no compensation for a lower price after you buy.
+
+## More stores with a 14-day price adjustment
+
+These three publish a short window on their own pages. Each works a little differently, so read the catch before you go.
+
+**Staples.** Staples' [Price Match Guarantee page](https://www.staples.com/sbd/cre/marketing/pmg) says that if you buy in a Staples store and tell them **within 14 days** that the same item is cheaper in its stores or on Staples.com, it will refund the difference. Ask at the customer service desk in your local store. Staples says it doesn't match its own timed sales, clearance, grand opening or Black Friday and Cyber Monday events, allows one price match per customer per item, and excludes things like gift cards, postage, tech services and in-store pickup orders.
+
+**REI.** REI's [price adjustment page](https://www.rei.com/help/price-adjustment) honors requests **within 14 days of the original purchase date** when REI's own price drops. It has to be the same product, color and size. REI Outlet purchases don't qualify, and REI says it doesn't price match other companies. Online orders go through the request form on that page.
+
+**JCPenney.** JCPenney's [Lowest Price Guarantee page](https://www.jcpenney.com/m/customer-service/our-lowest-price-guarantee) says that if a lower price is still valid, you can bring the qualifying ad and your JCPenney receipt **within 14 days of purchase** and it will pay back the difference. The catch is the word *ad*: it covers current advertised prices from JCPenney or a competitor, not unadvertised in-store markdowns. A competitor's clearance or closeout price, prices that need a club or loyalty card, and expired ads don't count. Unlike Staples, JCPenney says its guarantee has no Black Friday blackout.
+
+Looking for a store that isn't here? Kohl's, Macy's, Nordstrom and Gap are in the [clothing store guide](/guides/clothing-store-price-adjustment-policies/), B&H, Micro Center and Newegg in the [electronics store guide](/guides/electronics-store-price-adjustment-policies/), and West Elm, Pottery Barn and Wayfair in the [furniture store guide](/guides/furniture-store-price-adjustment-policies/).
 
 ## Can't get an adjustment? Return and rebuy
 
@@ -150,30 +176,41 @@ Missed a date anyway? See [what you can still do after a return window closes](/
 
 ## Sources
 
-All checked on Nov 4, 2026:
+All checked on Dec 17, 2026, unless noted:
 
 - [Target Help: What's Target's price match policy?](https://www.target.com/help/article/000062256): the 14-day window, the Nov. 1 to Dec. 24, 2026 holiday price match, receipt and proof rules, the identical item rule, how to request, and exclusions.
 - [Target Help: Price Match Guarantee](https://www.target.com/help/articles/policies-guidelines/price-match-guarantee): holiday dates, what proof is accepted (no screenshots), order number and receipt, rain checks, Target Plus and cases where Target can't match.
 - [Best Buy Price Match Guarantee FAQs](https://www.bestbuy.com/site/price-match-guarantee/best-buy-price-match-guarantee/pcmcat297300050000.c?id=pcmcat297300050000) (effective Oct. 30, 2026): Best Buy matching its own lower price during the return period, the holiday price match through Jan. 15, 2027, how to request, exclusions, the delivery and installment phone rules.
 - [Best Buy Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014): the 15-day and 60-day return periods and the extended holiday return period.
 - [Best Buy Corporate: holiday calendar](https://corporate.bestbuy.com/2026/holiday-calendar/) (Oct. 27, 2026): Best Buy's statement that it will match a drop in the price of a product it sells during the holiday season.
-- [Costco: Price Match - Costco.com Orders](https://customerservice.costco.com/app/answers/answer_view/a_id/628) (version published May 15, 2026): the 30-day window, promotion dates rule, no competitor matching, how to request online and at the warehouse, and exclusions.
-- [The Home Depot: Price Match Guarantee & Price Inquiries](https://www.homedepot.com/c/price-match-and-price-check): the 30-day price adjustment, what proof you need, how to ask, refund method and exclusions.
+- [Costco: Price Match - Costco.com Orders](https://customerservice.costco.com/app/answers/answer_view/a_id/628) (version published Dec. 8, 2026): the 30-day window, promotion dates rule, no competitor matching, how to request online and at the warehouse, and exclusions.
+- [The Home Depot: Price Match Guarantee & Price Inquiries](https://www.homedepot.com/c/price-match-and-price-check): the 30-day price adjustment, what proof you need, how to ask, refund method and exclusions. (Last read in full Nov 4, 2026; the page didn't load for our Dec 17 re-check, so confirm before you go.)
 - [Lowe's: Returns, Refunds & Exchanges](https://www.lowes.com/l/help/returns-policy): the "lower price after I make a purchase" answer, phone number and purchaser-only rule.
 - [Lowe's: Lowest Price Guarantee](https://www.lowes.com/l/about/lowest-price-guarantee): competitor price matching rules and exclusions including Black Friday and holiday promotions.
 - [Walmart Policies and Guidelines: Price Match Policy](https://corporate.walmart.com/policies) (section updated June 8, 2023): store price match at checkout, exclusions, and no price matching for previously purchased Walmart.com items.
 - [Ask Walmart: Does Walmart price match?](https://corporate.walmart.com/askwalmart/does-walmart-price-match): store versus Walmart.com rules and the store manager's final decision.
 - [Amazon: Pricing and Price Matching](https://www.amazon.com/gp/help/customer/display.html?nodeId=TDZ7rEMCXwi0eZtpmR): Amazon doesn't offer price matching compensation.
 - [Amazon: About the Pre-Order Price Guarantee](https://www.amazon.com/gp/help/customer/display.html?nodeId=TNPbc4KswePhOlODdm): the one written price guarantee, for qualifying not-yet-released items.
+- [Staples: Price Match Guarantee](https://www.staples.com/sbd/cre/marketing/pmg): the 14-day refund of the difference for store purchases, how to ask, one match per item, and excluded events and products.
+- [REI Co-op: Price adjustments](https://www.rei.com/help/price-adjustment): the 14-day window, same product, color and size, REI Outlet exclusion and no competitor matching.
+- [JCPenney: Lowest Price Guarantee Policy](https://www.jcpenney.com/m/customer-service/our-lowest-price-guarantee): the 14-day reimbursement with a valid ad and receipt, advertised prices only, no Black Friday blackout, and excluded price types.
 - [Chase: What is credit card price protection?](https://www.chase.com/personal/credit-cards/education/rewards-benefits/what-is-credit-card-price-protection): Chase cards currently don't include price protection, and how price protection claims usually work.
 
-This guide is not affiliated with Target, Best Buy, Costco, The Home Depot, Lowe's, Walmart, Amazon or Chase. Each store says it may change its policy and may deny or limit requests.
+This guide is not affiliated with Target, Best Buy, Costco, The Home Depot, Lowe's, Walmart, Amazon, Staples, REI, JCPenney or Chase. Each store says it may change its policy and may deny or limit requests.
 
 ## Frequently asked questions
 
 ### Which stores refund the difference if the price drops after I buy?
 
-Target, Best Buy, Costco and Home Depot may refund the difference if their own price drops. Amazon and Walmart do not offer a price adjustment; some shoppers return the item and buy it again if it's still returnable. Windows and proof rules differ by store, so check the sections above.
+Target, Best Buy, Costco, Home Depot, Staples, REI and JCPenney publish a way to get the difference back after a price drop. Amazon and Walmart do not offer a price adjustment; some shoppers return the item and buy it again if it's still returnable. Windows and proof rules differ by store, so check the sections above.
+
+### What's the last day for a Target holiday price adjustment?
+
+For purchases made from Nov. 1, 2026, Target's lower price has to appear on or before Dec. 24, 2026. Target's page doesn't give a separate last day to ask, so go as soon as you see the drop, with your receipt or packing slip.
+
+### Which stores give you 14 days to get a price drop back?
+
+Target, Staples (store purchases), REI and JCPenney (with a current ad) each publish a 14-day window. Costco and Home Depot give 30 days. Best Buy gives 15 days for most shoppers because the window follows its return period.
 
 ### Will Target refund the difference if the price drops after I buy?
 
