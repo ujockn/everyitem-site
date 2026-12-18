@@ -1,16 +1,16 @@
 ---
-title: Best Buy Return Policy for Laptops, Tablets, Monitors and Headphones
+title: Best Buy Laptop Return Policy: Windows, Opened Boxes and Fees
 seo_title: Best Buy Laptop Return Policy: 15 Days, No Fee | Every Item
-description: Best Buy return rules for laptops, MacBooks, iPads, monitors, headphones, Apple Watch and printers: how many days you get and which cost $45 to return.
-updated: 2026-12-04
+description: Can you return an opened laptop to Best Buy? Yes: 15 days (60 for members), Jan. 15 holiday cutoff, and no restocking fee on laptops or MacBooks. Full rules.
+updated: 2026-12-18
 published: 2026-12-05
 category: Store return policies
-quick_answer: Laptops, desktops, Wi-Fi tablets, monitors, headphones and printers get Best Buy's standard 15 days (60 for paid My Best Buy Plus and Total members), and none of them is on Best Buy's restocking fee list. Holiday purchases made Oct. 30 through Dec. 31, 2026 can go back through Jan. 15, 2027. Cellular iPads, cellular tablets and cellular Apple Watches are different. They count as activatable devices, so you get 14 days (30 for Verizon), no holiday extension, and a $45 fee if you opened the box.
+quick_answer: Yes, you can return an opened laptop, MacBook or desktop to Best Buy within 15 days of delivery (60 days for paid My Best Buy Plus and Total members) with no restocking fee, as long as it is like new, wiped and includes all accessories. Holiday purchases made Oct. 30 through Dec. 31, 2026 can go back through Jan. 15, 2027. Wi-Fi tablets, monitors, headphones and printers follow the same rules, while cellular iPads and cellular Apple Watches get 14 days (30 for Verizon), no holiday extension and a $45 fee if opened.
 draft: false
 ---
-Open a cellular iPad from Best Buy, change your mind, and the return costs **$45**. Open the Wi-Fi version of the same iPad and Best Buy's fee list has nothing for it, according to [Best Buy's Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014). For most computer gear the answer is simple: laptops, desktops, Wi-Fi tablets, monitors, headphones and printers get the standard return window and no restocking fee. The exceptions are anything with a cellular connection, a few consumables, and items you don't return complete and wiped. This guide goes category by category. Every detail comes from Best Buy's and the device makers' official pages, linked in [Sources](#sources). Policies change, so check the official page before you rely on it.
+Miss Best Buy's 15-day standard return window—or leave the charger out of the box—and Best Buy can deny your laptop return or take a nonrefundable deduction from your refund, according to [Best Buy's Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014). The good news: **laptops, MacBooks, gaming laptops and desktops get 15 days from delivery (60 days for paid My Best Buy Plus and Total members) and carry no restocking fee, even if you opened and used them**, and holiday purchases made Oct. 30 through Dec. 31, 2026 can go back through **Jan. 15, 2027**. Wi-Fi tablets, monitors, headphones and printers follow the same standard rules; the main trap is anything with a cellular connection (like a cellular iPad or cellular Apple Watch), which drops to 14 days and a **$45** fee if opened. Every detail below comes from Best Buy's and the device makers' official pages, linked in [Sources](#sources). Policies change, so check the official page before you rely on it.
 
-**Last checked: December 4, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Best Buy, Apple or Microsoft.
+**Last checked: December 18, 2026.** Every Item is an independent guide and is not affiliated with, endorsed by or sponsored by Best Buy, Apple or Microsoft.
 
 For the full policy (receipts, refunds, nonreturnable items), see our main [Best Buy return policy guide](/guides/best-buy-return-policy/). For TVs, cameras, appliances and consoles, see [Best Buy's return rules by product](/guides/best-buy-return-policy-by-product/).
 
@@ -18,7 +18,7 @@ For the full policy (receipts, refunds, nonreturnable items), see our main [Best
 
 | Product | Window (standard / paid members) | Fee if opened |
 | --- | --- | --- |
-| [Laptops, MacBooks, desktops, Mac mini](#laptops-and-desktops) | 15 / 60 days | None listed |
+| [Laptops, MacBooks, gaming laptops, desktops](#laptops-and-desktops) | 15 / 60 days | None listed |
 | [Wi-Fi tablets and iPads](#tablets-and-ipads-wi-fi-vs-cellular) | 15 / 60 days | None listed |
 | [Cellular tablets and iPads](#tablets-and-ipads-wi-fi-vs-cellular) | 14 days (Verizon: 30) | $45 |
 | [Computer monitors](#computer-monitors) | 15 / 60 days | None listed |
@@ -28,36 +28,36 @@ For the full policy (receipts, refunds, nonreturnable items), see our main [Best
 | [Printers](#printers-ink-and-3d-printers) | 15 / 60 days | None listed |
 | Opened ink and 3D printer filament | Not returnable | n/a |
 
-These are the standard windows. The window starts **the day you receive the item**, not the day you order it (see [when a return window starts](/guides/when-does-return-window-start/)), and it's the same for new, clearance, open-box, refurbished and pre-owned products. The 60-day member window doesn't apply to items from Marketplace (third-party) sellers. For open-box and refurbished laptops, see the [Best Buy open-box return policy](/guides/best-buy-open-box-return-policy/).
+These are the standard windows. The clock starts **the day you receive the item**, not the day you order it (see [when a return window starts](/guides/when-does-return-window-start/)), and it's the same for new, clearance, open-box, refurbished and pre-owned products. The 60-day member window doesn't apply to items from Marketplace (third-party) sellers. For open-box and refurbished laptops, see the [Best Buy open-box return policy](/guides/best-buy-open-box-return-policy/).
 
 The $45 fee and the 14-day limit only cover devices "capable of being activated" on a cellular network. There's no fee on an unopened product, and Best Buy charges no restocking fee on purchases made in **Alabama, Colorado, Hawaii, Iowa, Mississippi, Ohio, Oklahoma or South Carolina**, or where the law prohibits it.
 
 ## The 2026 holiday window
 
-Best Buy says purchases made **Oct. 30 through Dec. 31, 2026** can be returned **through Jan. 15, 2027**. That covers a laptop, Wi-Fi iPad, monitor or pair of headphones bought as a gift. Paid My Best Buy Plus and Total members get **until Jan. 31, 2027** for purchases made Oct. 30 through Dec. 3, and **60 days** for purchases on or after Dec. 4.
+Best Buy says purchases made **Oct. 30 through Dec. 31, 2026** can be returned **through Jan. 15, 2027**. That covers a laptop, MacBook, Wi-Fi iPad, monitor or pair of headphones bought as a gift. Paid My Best Buy Plus and Total members get **until Jan. 31, 2027** for purchases made Oct. 30 through Dec. 3, and **60 days** for purchases on or after Dec. 4.
 
 The extension doesn't cover activatable devices (cellular tablets and cellular wearables keep 14 days), **AppleCare+ plans** and other third-party contracts. Best Buy also says restocking fees and nonreturnable rules still apply during the holiday period. Other stores' dates are in our [holiday return deadlines for 2026](/guides/holiday-return-deadlines-2026/) guide.
 
 ## Laptops and desktops
 
-**Window:** 15 days, or 60 days for Plus and Total members. Best Buy's policy has no separate laptop row, so laptops, MacBooks, desktops and the Mac mini fall under "most products."
+**Window:** 15 days from delivery, or 60 days for paid My Best Buy Plus and Total members. Best Buy's policy has no separate laptop row, so Windows laptops, MacBooks, gaming laptops, Chromebooks, desktops and the Mac mini all fall under "most products."
 
-**Fee:** none. Laptops and desktops aren't on Best Buy's restocking fee list, whether you opened the box or not.
+**Opened laptops and restocking fees:** Yes, you can return an opened laptop to Best Buy with **no restocking fee**. Laptops and desktops aren't on Best Buy's restocking fee list, whether you opened the box, set up the operating system or tested it for a few days.
 
 **What can still cost you:**
 
-- **Missing parts.** Best Buy asks for all accessories and packaging. If something is missing, it may deny the return or take a nonrefundable deduction from your refund. Keep the charger, cables and box until the window closes.
+- **Missing parts.** Best Buy asks for all accessories and packaging. If the power adapter, cable or another included piece is missing, Best Buy may deny the return or take a nonrefundable deduction from your refund. Keep the charger, cables and box until the window closes.
 - **The battery.** Items with a rechargeable battery must come back with the original battery.
-- **Condition.** Returns must be like new. Best Buy may deny items that are damaged, dented or scratched, so check the lid and screen before you pack it.
-- **Bundles.** If you got a discount or a free item for buying the laptop with something else, you lose that benefit when you don't return everything.
-- **Software.** Opened physical copies of software can only be exchanged for the same item. Microsoft Office can be returned within 30 days by all customers. Microsoft 365 and antivirus subscriptions follow their own terms.
+- **Condition.** Returns must be like new. Best Buy may deny items that are damaged, dented or scratched, so check the lid, hinges and screen before you pack it.
+- **Gaming laptops and bundled digital codes.** Best Buy's [Digital Downloads FAQs](https://www.bestbuy.com/site/help-topics/downloading-digital-content/pcmcat224000050004.c?id=pcmcat224000050004) state that non-subscription digital content—including digital game codes and downloadable software—is **nonreturnable** once purchased. Under Best Buy's bundle rules, if a gaming laptop came with a free or discounted item or digital code and you don't return everything, you lose that bundle benefit and its value can be deducted from your refund.
+- **Physical software and Office.** Opened physical copies of software can only be exchanged for the same item. Microsoft Office can be returned within 30 days by all customers. Microsoft 365 and antivirus subscriptions follow their own terms.
 
 **Wipe it and unlink it first.** Best Buy says connected devices must have all data removed and not be linked to any cloud account or other device, or it may not accept the return.
 
-- **Mac:** Apple's guide to [preparing a Mac to sell or give away](https://support.apple.com/en-us/102773) says to use **Erase All Content and Settings** (macOS Monterey or later, on Apple silicon or T2 Macs). On older Macs, sign out of iCloud and iMessage, then erase and reinstall macOS from Recovery.
-- **Windows:** Microsoft's [Reset your PC](https://support.microsoft.com/en-us/windows/experience/backup-recovery/reset-your-pc) page says to go to **Settings > System > Recovery > Reset PC** and choose **Remove everything**. Microsoft recommends turning on **Clean data** if you're passing the PC on. Back up first, and have your BitLocker recovery key if the drive is encrypted.
+- **MacBook and Mac:** Apple's guide to [preparing a Mac to sell or give away](https://support.apple.com/en-us/102773) says to use **Erase All Content and Settings** (macOS Monterey or later, on Apple silicon or T2 Macs), which signs out of your Apple Account and turns off Find My Mac. On older Macs, sign out of iCloud and iMessage, then erase and reinstall macOS from Recovery.
+- **Windows and gaming laptops:** Microsoft's [Reset your PC](https://support.microsoft.com/en-us/windows/experience/backup-recovery/reset-your-pc) page says to go to **Settings > System > Recovery > Reset PC** and choose **Remove everything**. Microsoft recommends turning on **Clean data** if you're passing the PC on. Back up first, sign out of your Microsoft account, and have your BitLocker recovery key handy if the drive is encrypted.
 
-Not sure the laptop is the problem? Best Buy offers free phone help with a new computer bought there for 2 weeks after purchase, at 1-888-BEST BUY (1-888-237-8289). If it's actually defective, Best Buy says to return it within the window and it'll arrange a replacement.
+**Need help or past 15 days?** Best Buy offers free phone help with a new computer bought there for 2 weeks after purchase, at 1-888-BEST BUY (1-888-237-8289). If the laptop is defective within the return window, return it for a refund or replacement. Once the 15-day window (or holiday/member window) has closed, Best Buy doesn't have to accept a change-of-mind return—at that point your options are the manufacturer warranty, AppleCare+ or Geek Squad Protection, or the steps in our [missed return window guide](/guides/missed-return-window/).
 
 ## Tablets and iPads: Wi-Fi vs cellular
 
@@ -125,9 +125,10 @@ Every Item, our iPhone app (<a href="https://apps.apple.com/app/id6829561211">av
 
 ## Sources
 
-All checked on December 4, 2026:
+All checked on December 18, 2026:
 
 - [Best Buy Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014): return windows, the 2026 holiday period, activatable devices, restocking fees and exempt states, nonreturnable items (consumables, "products that interact with bodily fluids"), like-new condition, accessories, bundles, batteries, connected devices, software and Microsoft Office, new-computer phone help, refunds, gifts and shipping limits.
+- [Best Buy Digital Downloads FAQs](https://www.bestbuy.com/site/help-topics/downloading-digital-content/pcmcat224000050004.c?id=pcmcat224000050004): non-subscription digital content (downloads and codes) is nonreturnable once purchased.
 - [Best Buy Price Match Guarantee](https://www.bestbuy.com/site/help-topics/price-match-guarantee/pcmcat290300050002.c?id=pcmcat290300050002): matching Best Buy's own lower price during the return period and the Holiday Price Match Guarantee.
 - [My Best Buy Memberships](https://www.bestbuy.com/site/misc/my-best-buy/pcmcat309300050007.c?id=pcmcat309300050007): the 60-day return window for Plus and Total members.
 - [Apple: What to do before you sell, give away, trade in, or recycle your Mac](https://support.apple.com/en-us/102773): Erase All Content and Settings and the steps for older Macs.
@@ -141,15 +142,23 @@ This guide is not affiliated with Best Buy. Best Buy says it may amend its polic
 
 ### Does Best Buy charge a restocking fee on laptops?
 
-No. Laptops, MacBooks and desktops aren't on Best Buy's restocking fee list, so an opened laptop returned within the window in like-new condition, with all its accessories, has no listed fee. Missing parts can still mean a deduction from your refund.
+No. Laptops, MacBooks, gaming laptops and desktops aren't on Best Buy's restocking fee list, so an opened laptop returned within the window in like-new condition, with all its accessories, has no listed fee. Missing parts or unreturned bundle items can still mean a deduction from your refund.
 
 ### How long do you have to return a laptop to Best Buy?
 
 15 days from the day you receive it, or 60 days for paid My Best Buy Plus and Total members. Laptops bought Oct. 30 through Dec. 31, 2026 can go back through Jan. 15, 2027 (members get until Jan. 31 for purchases through Dec. 3, and 60 days after that).
 
+### Can you return a laptop to Best Buy after 15 days?
+
+Only if an extended window applies: purchases made Oct. 30 through Dec. 31, 2026 can go back through Jan. 15, 2027, and paid My Best Buy Plus and Total members get 60 days. Outside those windows, Best Buy doesn't have to accept a standard return; if the laptop is defective, use the manufacturer warranty, AppleCare+ or Geek Squad Protection.
+
 ### Can you return an opened MacBook to Best Buy?
 
 Yes, within the window and with no listed fee, if it's like new and complete. Erase it first (Erase All Content and Settings) and sign out of your Apple Account so Activation Lock is off. Best Buy may refuse devices still linked to an account.
+
+### Can you return a gaming laptop to Best Buy if you redeemed a bundled game code?
+
+You can still return the laptop within the window, but Best Buy lists non-subscription digital content as nonreturnable, and under its bundle rules returning only part of a bundle forfeits the bundle discount or free-item benefit. Expect the retail value of an unreturnable digital code or bonus item to be deducted from your refund.
 
 ### What is Best Buy's return policy on iPads and tablets?
 
