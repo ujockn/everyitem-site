@@ -5,6 +5,9 @@ description: How many days you have to return to Best Buy, what members get, res
 updated: 2026-12-16
 category: Store return policies
 quick_answer: Most Best Buy purchases can be returned or exchanged within 15 days of the day you receive them, or 60 days for paid My Best Buy Plus and Total members. For the 2026 holidays, most purchases made Oct. 30 through Dec. 31 can come back through Jan. 15, 2027. Phones and other activatable devices get 14 days (30 for Verizon), and some opened items carry a $45 or 15% restocking fee.
+top_cta_intro: Keeping track of a Best Buy purchase?
+top_cta_label: Track your Best Buy returns in Every Item
+top_cta_url: https://apps.apple.com/app/apple-store/id6829561211?ppid=2fb0bd64-da91-47b3-8ccb-a7847befca62&pt=129722625&ct=site-returns&mt=8
 ---
 Miss Best Buy's return window by a day, or open the wrong kind of item, and getting your money back gets harder or more expensive. Best Buy's [Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014) keeps **$45** when you return an opened phone and **15% of the price** on an opened camera, drone or projector, and a return without proof of purchase gets store credit with no sales tax back.
 

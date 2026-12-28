@@ -7,6 +7,9 @@ published: 2026-12-05
 category: Store return policies
 quick_answer: Yes, you can return an opened laptop, MacBook or desktop to Best Buy within 15 days of delivery (60 days for paid My Best Buy Plus and Total members) with no restocking fee, as long as it is like new, wiped and includes all accessories. Holiday purchases made Oct. 30 through Dec. 31, 2026 can go back through Jan. 15, 2027. Wi-Fi tablets, monitors, headphones and printers follow the same rules, while cellular iPads and cellular Apple Watches get 14 days (30 for Verizon), no holiday extension and a $45 fee if opened.
 draft: false
+top_cta_intro: Keeping track of a Best Buy laptop or other device?
+top_cta_label: Track your return deadline in Every Item
+top_cta_url: https://apps.apple.com/app/apple-store/id6829561211?ppid=2fb0bd64-da91-47b3-8ccb-a7847befca62&pt=129722625&ct=site-returns&mt=8
 ---
 Miss Best Buy's 15-day standard return window—or leave the charger out of the box—and Best Buy can deny your laptop return or take a nonrefundable deduction from your refund, according to [Best Buy's Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014). The good news: **laptops, MacBooks, gaming laptops and desktops get 15 days from delivery (60 days for paid My Best Buy Plus and Total members) and carry no restocking fee, even if you opened and used them**, and holiday purchases made Oct. 30 through Dec. 31, 2026 can go back through **Jan. 15, 2027**. Wi-Fi tablets, monitors, headphones and printers follow the same standard rules; the main trap is anything with a cellular connection (like a cellular iPad or cellular Apple Watch), which drops to 14 days and a **$45** fee if opened. Every detail below comes from Best Buy's and the device makers' official pages, linked in [Sources](#sources). Policies change, so check the official page before you rely on it.
 

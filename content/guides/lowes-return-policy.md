@@ -6,6 +6,9 @@ updated: 2026-11-17
 category: Store return policies
 quick_answer: Most new, unused Lowe's purchases can be returned or exchanged within 90 days with proof of purchase. Major appliances and a few other big items must be returned within 48 hours of delivery or pickup, while TVs, electronics, most outdoor power equipment, liquid paint and many plants get 30 days. Trees, shrubs and perennials get 365 days. Lowe's won't take a return without proof of purchase, but it can look up the sale with your card, phone number, order number or MyLowe's account.
 draft: false
+top_cta_intro: Keeping track of a Lowe's purchase?
+top_cta_label: Track your Lowe's returns in Every Item
+top_cta_url: https://apps.apple.com/app/apple-store/id6829561211?ppid=2fb0bd64-da91-47b3-8ccb-a7847befca62&pt=129722625&ct=site-returns&mt=8
 ---
 A new washer that turns out to be the wrong fit has to be returned to Lowe's within **48 hours** of delivery or pickup, not 90 days, according to Lowe's [Returns, Refunds & Exchanges page](https://www.lowes.com/l/help/returns-policy). Wait too long on a custom special order and it costs you too: those returned or canceled more than 72 hours after purchase carry a **20% restocking fee**. For most other things you buy at Lowe's, you have **90 days** with proof of purchase. This guide covers every return window Lowe's lists, what to do without a receipt, gifts and holiday items, how refunds are paid, what can't go back, and where price adjustments fit in. Every detail comes from Lowe's official pages, linked in [Sources](#sources).
 

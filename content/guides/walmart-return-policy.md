@@ -5,6 +5,9 @@ description: Most Walmart items get 90 days. Holiday 2026: buy Oct. 1 to Dec. 31
 updated: 2026-12-09
 category: Store return policies
 quick_answer: Most Walmart items can be returned within 90 days of purchase or receipt. Consumer electronics and most Marketplace items get 30 days, most wireless phones 14 days, and major appliances 2 days for a full refund. For the 2026 holidays, most eligible items bought in a Walmart store or on Walmart.com from Oct. 1 through Dec. 31, 2026 can go back through Jan. 31, 2027. Walmart lists exceptions such as wireless phones, protection plans, major appliances, Dyson products and select seasonal and luxury goods.
+top_cta_intro: Keeping track of a Walmart purchase?
+top_cta_label: Track your Walmart returns in Every Item
+top_cta_url: https://apps.apple.com/app/apple-store/id6829561211?ppid=2fb0bd64-da91-47b3-8ccb-a7847befca62&pt=129722625&ct=site-returns&mt=8
 ---
 Once a Walmart return window closes, the refund usually goes with it: for an opened major appliance past its 2-day window, for example, Walmart's [return policy](https://corporate.walmart.com/policies) points you to the manufacturer's warranty instead. The good news is that most things get **90 days**, and anything eligible that you buy between **Oct. 1 and Dec. 31, 2026** can go back until **Jan. 31, 2027**, according to [Walmart's holiday return answer](https://corporate.walmart.com/askwalmart/what-is-walmarts-holiday-return-policy). This guide covers the shorter windows for phones, electronics and appliances, the holiday exceptions, returns without a receipt and how fast refunds arrive. Every detail comes from Walmart's official pages, linked in [Sources](#sources).
 

@@ -343,6 +343,18 @@ def load_guides(include_drafts):
     return sorted(guides, key=lambda g: g["updated"], reverse=True)
 
 
+def top_cta_html(guide):
+    """Optional download link shown directly after the quick answer."""
+    link = guide.get("top_cta_url", "").strip()
+    label = guide.get("top_cta_label", "").strip()
+    intro = guide.get("top_cta_intro", "").strip()
+    if not link or not label:
+        return ""
+    return (f'<p class="top-cta">{esc(intro)} '
+            f'<a href="{esc(link)}">{esc(label)}</a>'
+            f'. Free iPhone app, no account needed.</p>')
+
+
 def build_guide(guide, base, guide_tpl, css_href, out_dir):
     main_md, faqs = split_faq(guide["body"])
     body_html, toc_tokens = md_to_html(main_md)
@@ -405,6 +417,7 @@ def build_guide(guide, base, guide_tpl, css_href, out_dir):
         updated_iso=guide["updated"],
         updated_nice=nice_date(guide["updated"]),
         quick_answer=esc(guide["quick_answer"]),
+        top_cta=top_cta_html(guide),
         toc=toc_html,
         content=body_html,
         cta_title=CTA_TITLE,

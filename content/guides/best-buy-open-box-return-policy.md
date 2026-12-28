@@ -6,6 +6,9 @@ updated: 2026-11-30
 published: 2026-11-30
 category: Store return policies
 quick_answer: Yes. Best Buy gives open-box, clearance, refurbished and pre-owned items the same return window as new ones, counted from the day you get the item. That's 15 days for most products, 60 for paid My Best Buy Plus and Total members, and 14 for phones (30 for Verizon). Most purchases made Oct. 30 to Dec. 31, 2026 can go back until Jan. 15, 2027. Items marked Final Sale can't be returned, and the item has to come back like new with everything it came with.
+top_cta_intro: Keeping track of a Best Buy open-box purchase?
+top_cta_label: Track your return deadline in Every Item
+top_cta_url: https://apps.apple.com/app/apple-store/id6829561211?ppid=2fb0bd64-da91-47b3-8ccb-a7847befca62&pt=129722625&ct=site-returns&mt=8
 ---
 Bring an open-box item back to Best Buy without everything it came with, and Best Buy can **refuse the return or keep part of your refund** for what's missing, according to its [Return & Exchange Policy](https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014). That's easy to get wrong when the item came out of an already-opened box.
 
